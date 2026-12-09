@@ -1,0 +1,19 @@
+kind,sku,model,summary,size,material_or_spec,reference_url
+lid,PCLID0303,PCLID0303,B-stage adhesive ceramic flat lid,2.90 x 2.90 mm,Black alumina (Al2O3) ceramic,https://mstchip.com/store/ic-package-lids/PCLID0303
+lid,PCLID0404,PCLID0404,B-stage adhesive ceramic flat lid,3.90 x 3.90 mm,Black alumina (Al2O3) ceramic,https://mstchip.com/store/ic-package-lids/PCLID0404
+lid,PCLID0505,PCLID0505,B-stage adhesive ceramic flat lid,4.90 x 4.90 mm,Black alumina (Al2O3) ceramic,https://mstchip.com/store/ic-package-lids/PCLID0505
+lid,PCLID0606,PCLID0606,B-stage adhesive ceramic flat lid,5.90 x 5.90 mm,Black alumina (Al2O3) ceramic,https://mstchip.com/store/ic-package-lids/PCLID0606
+lid,PCLID0707,PCLID0707,B-stage adhesive ceramic flat lid,6.90 x 6.90 mm,Black alumina (Al2O3) ceramic,https://mstchip.com/store/ic-package-lids/PCLID0707
+lid,PCLID0808,PCLID0808,B-stage adhesive ceramic flat lid,7.90 x 7.90 mm,Black alumina (Al2O3) ceramic,https://mstchip.com/store/ic-package-lids/PCLID0808
+lid,PCLID0909,PCLID0909,B-stage adhesive ceramic flat lid,8.90 x 8.90 mm,Black alumina (Al2O3) ceramic,https://mstchip.com/store/ic-package-lids/PCLID0909
+lid,PCLID1010,PCLID1010,B-stage adhesive ceramic flat lid,9.90 x 9.90 mm,Black alumina (Al2O3) ceramic,https://mstchip.com/store/ic-package-lids/PCLID1010
+lid,PCLID1212,PCLID1212,B-stage adhesive ceramic flat lid,11.85 x 11.85 mm,Black alumina (Al2O3) ceramic,https://mstchip.com/store/ic-package-lids/PCLID1212
+lid,QFN77LIDKAU,QFN77LIDKAU,Kovar flat lid with Au80Sn20 solder,6.90 x 6.90 mm,-,https://mstchip.com/store/ic-package-lids/QFN77LIDKAU
+socket,SKT-QFN16-3X3,16QN50S23030,Plastronics (Smiths Interconnect) QFN16,Body 3 × 3 mm,0.5 mm pitch; lidded clamshell; spring-probe contacts,https://mstchip.com/store/ic-test-sockets/SKT-QFN16-3X3
+socket,SKT-QFN24-4X4,24QN50S14040,Plastronics (Smiths Interconnect) QFN24,Body 4 × 4 mm,0.5 mm pitch; lidded clamshell; spring-probe contacts,https://mstchip.com/store/ic-test-sockets/SKT-QFN24-4X4
+socket,SKT-QFN32-5X5,32QN50S15050,Plastronics (Smiths Interconnect) QFN32,Body 5 × 5 mm,0.5 mm pitch; lidded clamshell; spring-probe contacts,https://mstchip.com/store/ic-test-sockets/SKT-QFN32-5X5
+socket,SKT-QFN48-6X6,48QN40TS16060,Plastronics (Smiths Interconnect) QFN48,Body 6 × 6 mm,0.4 mm pitch; lidded clamshell; spring-probe contacts,https://mstchip.com/store/ic-test-sockets/SKT-QFN48-6X6
+socket,SKT-QFN48-7X7,48QN50S17070,Plastronics (Smiths Interconnect) QFN48,Body 7 × 7 mm,0.5 mm pitch; lidded clamshell; spring-probe contacts,https://mstchip.com/store/ic-test-sockets/SKT-QFN48-7X7
+socket,SKT-QFN64-9X9,64QN50S19090,Plastronics (Smiths Interconnect) QFN64,Body 9 × 9 mm,0.5 mm pitch; lidded clamshell; spring-probe contacts,https://mstchip.com/store/ic-test-sockets/SKT-QFN64-9X9
+socket,SKT-QFP64-BURN,OTQ-64-0.5-01,Enplas QFP64 (LQFP/TQFP),Body 10 × 10 mm,0.5 mm pitch; open-top pinch type,https://mstchip.com/store/ic-test-sockets/SKT-QFP64-BURN
+socket,SKT-SOP8-DIP,70-0901 (DIL8W/SOIC8 ZIF 150mil),Elnec SOIC8 150 mil,Body 3.9 mm,1.27 mm pitch; ZIF open-top; DIL8 plug,https://mstchip.com/store/ic-test-sockets/SKT-SOP8-DIP

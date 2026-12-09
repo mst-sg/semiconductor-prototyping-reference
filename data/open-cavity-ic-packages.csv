@@ -1,0 +1,43 @@
+sku,type,body_mm,pins,pitch,cavity_depth,die_attach_area,material,candidate_lid,candidate_socket,reference_url
+ALNP-8-3-6.5,Empty plastic QFN package,3.00 x 3.00 mm,8,0.65 mm,0.65 mm,1.36 x 1.36 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-8-3-6.5
+ALNP-12-3-5,Empty plastic QFN package,3.00 x 3.00 mm,12,0.5 mm,0.65 mm,1.36 x 1.36 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-12-3-5
+ALNP-12-3-6.5,Empty plastic QFN package,3.00 x 3.00 mm,12,0.65 mm,0.65 mm,1.36 x 1.36 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-12-3-6.5
+ALNP-16-3-5,Empty plastic QFN package,3.00 x 3.00 mm,16,0.5 mm,0.65 mm,1.36 x 1.36 mm,LCP Air-Cavity Plastic,PCLID0303,SKT-QFN16-3X3,https://mstchip.com/store/empty-ic-packages/ALNP-16-3-5
+ALNP-12-4-6.5,Empty plastic QFN package,4.00 x 4.00 mm,12,0.65 mm,0.65 mm,2.30 x 2.30 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-12-4-6.5
+ALNP-16-4-6.5,Empty plastic QFN package,4.00 x 4.00 mm,16,0.65 mm,0.65 mm,2.30 x 2.30 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-16-4-6.5
+ALNP-20-4-5,Empty plastic QFN package,4.00 x 4.00 mm,20,0.5 mm,0.65 mm,2.30 x 2.30 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-20-4-5
+ALNP-24-4-5,Empty plastic QFN package,4.00 x 4.00 mm,24,0.5 mm,0.65 mm,2.30 x 2.30 mm,LCP Air-Cavity Plastic,PCLID0404,SKT-QFN24-4X4,https://mstchip.com/store/empty-ic-packages/ALNP-24-4-5
+ALNP-28-4-4,Empty plastic QFN package,4.00 x 4.00 mm,28,0.4 mm,0.65 mm,2.30 x 2.30 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-28-4-4
+ALNP-28-5-5,Empty plastic QFN package,5.00 x 5.00 mm,28,0.5 mm,0.65 mm,3.30 x 3.30 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-28-5-5
+ALNP-32-5-5,Empty plastic QFN package,5.00 x 5.00 mm,32,0.5 mm,0.65 mm,3.30 x 3.30 mm,LCP Air-Cavity Plastic,PCLID0505,SKT-QFN32-5X5,https://mstchip.com/store/empty-ic-packages/ALNP-32-5-5
+ALNP-32-5-5H,Empty plastic QFN package,5.00 x 5.00 mm,32,0.5 mm,1.25 mm,3.30 x 3.30 mm,LCP Air-Cavity Plastic,PCLID0505,SKT-QFN32-5X5,https://mstchip.com/store/empty-ic-packages/ALNP-32-5-5H
+ALNP-40-5-4,Empty plastic QFN package,5.00 x 5.00 mm,40,0.4 mm,0.65 mm,3.30 x 3.30 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-40-5-4
+ALNP-36-6-5,Empty plastic QFN package,6.00 x 6.00 mm,36,0.5 mm,0.65 mm,4.24 x 4.24 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-36-6-5
+ALNP-40-6-5H,Empty plastic QFN package,6.00 x 6.00 mm,40,0.5 mm,1.25 mm,4.24 x 4.24 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-40-6-5H
+ALNP-40-6-5F,Empty plastic QFN package,6.00 x 6.00 mm,40,0.5 mm,0.25 mm,4.24 x 4.24 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-40-6-5F
+ALNP-24-7-10,Empty plastic QFN package,7.00 x 7.00 mm,24,1 mm,0.65 mm,5.20 x 5.20 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-24-7-10
+ALNP-44-7-5,Empty plastic QFN package,7.00 x 7.00 mm,44,0.5 mm,0.65 mm,5.20 x 5.20 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-44-7-5
+ALNP-48-7-5H,Empty plastic QFN package,7.00 x 7.00 mm,48,0.5 mm,1.25 mm,5.20 x 5.20 mm,LCP; Cu 194 with nickel/gold plating,PCLID0707,SKT-QFN48-7X7,https://mstchip.com/store/empty-ic-packages/ALNP-48-7-5H
+ALNP-32-8-8,Empty plastic QFN package,8.00 x 8.00 mm,32,0.8 mm,0.65 mm,6.04 x 6.04 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-32-8-8
+ALNP-56-8-5H,Empty plastic QFN package,8.00 x 8.00 mm,56,0.5 mm,1.25 mm,6.04 x 6.04 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-56-8-5H
+ALNP-44-9-6.5,Empty plastic QFN package,9.00 x 9.00 mm,44,0.65 mm,0.65 mm,6.90 x 6.90 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-44-9-6.5
+ALNP-64-9-5H,Empty plastic QFN package,9.00 x 9.00 mm,64,0.5 mm,1.25 mm,6.90 x 6.90 mm,LCP Air-Cavity Plastic,PCLID0909,SKT-QFN64-9X9,https://mstchip.com/store/empty-ic-packages/ALNP-64-9-5H
+ALNP-72-10-5,Empty plastic QFN package,10.00 x 10.00 mm,72,0.5 mm,0.65 mm,7.80 x 7.80 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-72-10-5
+ALNP-88-10-4,Empty plastic QFN package,10.00 x 10.00 mm,88,0.4 mm,0.65 mm,7.80 x 7.80 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-88-10-4
+ALNP-96-10-4,Empty plastic QFN package,10.00 x 10.00 mm,96,0.4 mm,0.65 mm,7.80 x 7.80 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-96-10-4
+ALNP-100-12-4H,Empty plastic QFN package,12.00 x 12.00 mm,100,0.4 mm,1.25 mm,9.00 x 9.00 mm,LCP Air-Cavity Plastic,PCLID1212,-,https://mstchip.com/store/empty-ic-packages/ALNP-100-12-4H
+CSMD-2-0.1,Empty HTCC CSMD ceramic package,6.00 x 3.50 mm,-,-,-,2.40 x 2.40 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSMD-2-0.1
+CSMD-2-0.2,Empty HTCC CSMD ceramic package,7.95 x 5.50 mm,-,-,-,3.20 x 3.00 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSMD-2-0.2
+CSMD-2-0.3,Empty HTCC CSMD ceramic package,8.00 x 6.00 mm,-,-,-,4.50 x 4.50 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSMD-2-0.3
+CSMD-3-0.5,Empty HTCC CSMD ceramic package,10.20 x 7.50 mm,-,-,-,5.40 x 4.05 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSMD-3-0.5
+CSMD-3-1.0,Empty HTCC CSMD ceramic package,15.88 x 11.43 mm,-,-,-,8.40 x 8.20 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSMD-3-1.0
+CSOP-08B,Empty HTCC CSOP ceramic package,11.00 x 11.00 mm,8,-,-,3.00 x 2.74 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSOP-08B
+CSOP-08U,Empty HTCC CSOP ceramic package,11.00 x 11.00 mm,8,-,-,3.00 x 2.74 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSOP-08U
+CSOP-10L,Empty HTCC CSOP ceramic package,12.50 x 12.25 mm,10,-,-,5.75 x 4.25 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSOP-10L
+CSOP-14,Empty HTCC CSOP ceramic package,16.80 x 15.50 mm,14,-,-,4.50 x 2.40 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSOP-14
+CSOP-24B,Empty HTCC CSOP ceramic package,21.00 x 17.60 mm,24,-,-,6.90 x 4.30 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSOP-24B
+BGA1313-256BALLS,Empty BGA cavity package,13.00 x 13.00 mm,256,0.7 mm,3 mm,8.00 x 8.00 mm,BGA Cavity,-,-,https://mstchip.com/store/empty-ic-packages/BGA1313-256BALLS
+BGA2020-512BALLS,Empty BGA cavity package,20.00 x 20.00 mm,512,0.7 mm,3 mm,16.00 x 16.00 mm,BGA Cavity,-,-,https://mstchip.com/store/empty-ic-packages/BGA2020-512BALLS
+ALNC-144-20-5,Empty IC cavity package,20.00 x 20.00 mm,144,0.5 mm,3 mm,16.00 x 16.00 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/ALNC-144-20-5
+CQFP144-01,Empty IC cavity package,19.00 x 19.00 mm,144,0.5 mm,1.5 mm,12.00 x 12.00 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CQFP144-01
+ALNC-48-7-5C,Empty HTCC ceramic QFN48 package,7.00 x 7.00 mm,48,0.5 mm,0.5 mm,5.00 x 5.00 mm,"Alumina (Al2O3), HTCC",QFN77LIDKAU,SKT-QFN48-7X7,https://mstchip.com/store/empty-ic-packages/ALNC-48-7-5C

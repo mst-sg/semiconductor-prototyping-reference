@@ -1,0 +1,89 @@
+# Open-Cavity IC Packages, Matching Lids & QFN/QFP Test Sockets
+
+Verified engineering reference matrix for bare-die prototyping, RF/MEMS evaluation, and first-silicon bring-up. Covers air-cavity LCP QFN (`ALNP`), HTCC ceramic QFN/CQFP/CSOP/CSMD (`ALNC`, `CQFP`, `CSOP`, `CSMD`), BGA cavity packages, B-stage alumina / AuSn Kovar lids, and compatible clamshell / open-top test sockets.
+
+> **Engineering note:** Always confirm die thickness, wire-bond loop height, pad layout, lid sealing process (B-stage epoxy vs. AuSn eutectic), and socket clamp force against the current assembly drawing before committing hardware. Data compiled from public catalog evidence at [mstchip.com/store/empty-ic-packages](https://mstchip.com/store/empty-ic-packages).
+
+## 1. Empty Open-Cavity IC Packages (`42` published outlines)
+
+| Package Code | Body Size | Leads | Pitch | Cavity Depth | Nominal Die-Attach Area | Material / Process | Candidate Lid | Candidate Socket | Spec Page |
+|---|---|---:|---|---|---|---|---|---|---|
+| `ALNP-8-3-6.5` | 3.00 x 3.00 mm | 8 | 0.65 mm | 0.65 mm | 1.36 x 1.36 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-8-3-6.5) |
+| `ALNP-12-3-5` | 3.00 x 3.00 mm | 12 | 0.5 mm | 0.65 mm | 1.36 x 1.36 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-12-3-5) |
+| `ALNP-12-3-6.5` | 3.00 x 3.00 mm | 12 | 0.65 mm | 0.65 mm | 1.36 x 1.36 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-12-3-6.5) |
+| `ALNP-16-3-5` | 3.00 x 3.00 mm | 16 | 0.5 mm | 0.65 mm | 1.36 x 1.36 mm | LCP Air-Cavity Plastic | [`PCLID0303`](https://mstchip.com/store/ic-package-lids/PCLID0303) | [`SKT-QFN16-3X3`](https://mstchip.com/store/ic-test-sockets/SKT-QFN16-3X3) | [View](https://mstchip.com/store/empty-ic-packages/ALNP-16-3-5) |
+| `ALNP-12-4-6.5` | 4.00 x 4.00 mm | 12 | 0.65 mm | 0.65 mm | 2.30 x 2.30 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-12-4-6.5) |
+| `ALNP-16-4-6.5` | 4.00 x 4.00 mm | 16 | 0.65 mm | 0.65 mm | 2.30 x 2.30 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-16-4-6.5) |
+| `ALNP-20-4-5` | 4.00 x 4.00 mm | 20 | 0.5 mm | 0.65 mm | 2.30 x 2.30 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-20-4-5) |
+| `ALNP-24-4-5` | 4.00 x 4.00 mm | 24 | 0.5 mm | 0.65 mm | 2.30 x 2.30 mm | LCP Air-Cavity Plastic | [`PCLID0404`](https://mstchip.com/store/ic-package-lids/PCLID0404) | [`SKT-QFN24-4X4`](https://mstchip.com/store/ic-test-sockets/SKT-QFN24-4X4) | [View](https://mstchip.com/store/empty-ic-packages/ALNP-24-4-5) |
+| `ALNP-28-4-4` | 4.00 x 4.00 mm | 28 | 0.4 mm | 0.65 mm | 2.30 x 2.30 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-28-4-4) |
+| `ALNP-28-5-5` | 5.00 x 5.00 mm | 28 | 0.5 mm | 0.65 mm | 3.30 x 3.30 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-28-5-5) |
+| `ALNP-32-5-5` | 5.00 x 5.00 mm | 32 | 0.5 mm | 0.65 mm | 3.30 x 3.30 mm | LCP Air-Cavity Plastic | [`PCLID0505`](https://mstchip.com/store/ic-package-lids/PCLID0505) | [`SKT-QFN32-5X5`](https://mstchip.com/store/ic-test-sockets/SKT-QFN32-5X5) | [View](https://mstchip.com/store/empty-ic-packages/ALNP-32-5-5) |
+| `ALNP-32-5-5H` | 5.00 x 5.00 mm | 32 | 0.5 mm | 1.25 mm | 3.30 x 3.30 mm | LCP Air-Cavity Plastic | [`PCLID0505`](https://mstchip.com/store/ic-package-lids/PCLID0505) | [`SKT-QFN32-5X5`](https://mstchip.com/store/ic-test-sockets/SKT-QFN32-5X5) | [View](https://mstchip.com/store/empty-ic-packages/ALNP-32-5-5H) |
+| `ALNP-40-5-4` | 5.00 x 5.00 mm | 40 | 0.4 mm | 0.65 mm | 3.30 x 3.30 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-40-5-4) |
+| `ALNP-36-6-5` | 6.00 x 6.00 mm | 36 | 0.5 mm | 0.65 mm | 4.24 x 4.24 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-36-6-5) |
+| `ALNP-40-6-5H` | 6.00 x 6.00 mm | 40 | 0.5 mm | 1.25 mm | 4.24 x 4.24 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-40-6-5H) |
+| `ALNP-40-6-5F` | 6.00 x 6.00 mm | 40 | 0.5 mm | 0.25 mm | 4.24 x 4.24 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-40-6-5F) |
+| `ALNP-24-7-10` | 7.00 x 7.00 mm | 24 | 1 mm | 0.65 mm | 5.20 x 5.20 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-24-7-10) |
+| `ALNP-44-7-5` | 7.00 x 7.00 mm | 44 | 0.5 mm | 0.65 mm | 5.20 x 5.20 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-44-7-5) |
+| `ALNP-48-7-5H` | 7.00 x 7.00 mm | 48 | 0.5 mm | 1.25 mm | 5.20 x 5.20 mm | LCP; Cu 194 with nickel/gold plating | [`PCLID0707`](https://mstchip.com/store/ic-package-lids/PCLID0707) | [`SKT-QFN48-7X7`](https://mstchip.com/store/ic-test-sockets/SKT-QFN48-7X7) | [View](https://mstchip.com/store/empty-ic-packages/ALNP-48-7-5H) |
+| `ALNP-32-8-8` | 8.00 x 8.00 mm | 32 | 0.8 mm | 0.65 mm | 6.04 x 6.04 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-32-8-8) |
+| `ALNP-56-8-5H` | 8.00 x 8.00 mm | 56 | 0.5 mm | 1.25 mm | 6.04 x 6.04 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-56-8-5H) |
+| `ALNP-44-9-6.5` | 9.00 x 9.00 mm | 44 | 0.65 mm | 0.65 mm | 6.90 x 6.90 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-44-9-6.5) |
+| `ALNP-64-9-5H` | 9.00 x 9.00 mm | 64 | 0.5 mm | 1.25 mm | 6.90 x 6.90 mm | LCP Air-Cavity Plastic | [`PCLID0909`](https://mstchip.com/store/ic-package-lids/PCLID0909) | [`SKT-QFN64-9X9`](https://mstchip.com/store/ic-test-sockets/SKT-QFN64-9X9) | [View](https://mstchip.com/store/empty-ic-packages/ALNP-64-9-5H) |
+| `ALNP-72-10-5` | 10.00 x 10.00 mm | 72 | 0.5 mm | 0.65 mm | 7.80 x 7.80 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-72-10-5) |
+| `ALNP-88-10-4` | 10.00 x 10.00 mm | 88 | 0.4 mm | 0.65 mm | 7.80 x 7.80 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-88-10-4) |
+| `ALNP-96-10-4` | 10.00 x 10.00 mm | 96 | 0.4 mm | 0.65 mm | 7.80 x 7.80 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-96-10-4) |
+| `ALNP-100-12-4H` | 12.00 x 12.00 mm | 100 | 0.4 mm | 1.25 mm | 9.00 x 9.00 mm | LCP Air-Cavity Plastic | [`PCLID1212`](https://mstchip.com/store/ic-package-lids/PCLID1212) | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-100-12-4H) |
+| `CSMD-2-0.1` | 6.00 x 3.50 mm | - | - | - | 2.40 x 2.40 mm | HTCC Ceramic | - | - | [View](https://mstchip.com/store/empty-ic-packages/CSMD-2-0.1) |
+| `CSMD-2-0.2` | 7.95 x 5.50 mm | - | - | - | 3.20 x 3.00 mm | HTCC Ceramic | - | - | [View](https://mstchip.com/store/empty-ic-packages/CSMD-2-0.2) |
+| `CSMD-2-0.3` | 8.00 x 6.00 mm | - | - | - | 4.50 x 4.50 mm | HTCC Ceramic | - | - | [View](https://mstchip.com/store/empty-ic-packages/CSMD-2-0.3) |
+| `CSMD-3-0.5` | 10.20 x 7.50 mm | - | - | - | 5.40 x 4.05 mm | HTCC Ceramic | - | - | [View](https://mstchip.com/store/empty-ic-packages/CSMD-3-0.5) |
+| `CSMD-3-1.0` | 15.88 x 11.43 mm | - | - | - | 8.40 x 8.20 mm | HTCC Ceramic | - | - | [View](https://mstchip.com/store/empty-ic-packages/CSMD-3-1.0) |
+| `CSOP-08B` | 11.00 x 11.00 mm | 8 | - | - | 3.00 x 2.74 mm | HTCC Ceramic | - | - | [View](https://mstchip.com/store/empty-ic-packages/CSOP-08B) |
+| `CSOP-08U` | 11.00 x 11.00 mm | 8 | - | - | 3.00 x 2.74 mm | HTCC Ceramic | - | - | [View](https://mstchip.com/store/empty-ic-packages/CSOP-08U) |
+| `CSOP-10L` | 12.50 x 12.25 mm | 10 | - | - | 5.75 x 4.25 mm | HTCC Ceramic | - | - | [View](https://mstchip.com/store/empty-ic-packages/CSOP-10L) |
+| `CSOP-14` | 16.80 x 15.50 mm | 14 | - | - | 4.50 x 2.40 mm | HTCC Ceramic | - | - | [View](https://mstchip.com/store/empty-ic-packages/CSOP-14) |
+| `CSOP-24B` | 21.00 x 17.60 mm | 24 | - | - | 6.90 x 4.30 mm | HTCC Ceramic | - | - | [View](https://mstchip.com/store/empty-ic-packages/CSOP-24B) |
+| `BGA1313-256BALLS` | 13.00 x 13.00 mm | 256 | 0.7 mm | 3 mm | 8.00 x 8.00 mm | BGA Cavity | - | - | [View](https://mstchip.com/store/empty-ic-packages/BGA1313-256BALLS) |
+| `BGA2020-512BALLS` | 20.00 x 20.00 mm | 512 | 0.7 mm | 3 mm | 16.00 x 16.00 mm | BGA Cavity | - | - | [View](https://mstchip.com/store/empty-ic-packages/BGA2020-512BALLS) |
+| `ALNC-144-20-5` | 20.00 x 20.00 mm | 144 | 0.5 mm | 3 mm | 16.00 x 16.00 mm | HTCC Ceramic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNC-144-20-5) |
+| `CQFP144-01` | 19.00 x 19.00 mm | 144 | 0.5 mm | 1.5 mm | 12.00 x 12.00 mm | HTCC Ceramic | - | - | [View](https://mstchip.com/store/empty-ic-packages/CQFP144-01) |
+| `ALNC-48-7-5C` | 7.00 x 7.00 mm | 48 | 0.5 mm | 0.5 mm | 5.00 x 5.00 mm | Alumina (Al2O3), HTCC | [`QFN77LIDKAU`](https://mstchip.com/store/ic-package-lids/QFN77LIDKAU) | [`SKT-QFN48-7X7`](https://mstchip.com/store/ic-test-sockets/SKT-QFN48-7X7) | [View](https://mstchip.com/store/empty-ic-packages/ALNC-48-7-5C) |
+
+## 2. Matching Ceramic & Kovar Package Lids (`10` models)
+
+| Lid Code | Type | Lid Size | Material / Adhesive Notes | Spec Page |
+|---|---|---|---|---|
+| `PCLID0303` | B-stage adhesive ceramic flat lid | 2.90 x 2.90 mm | Black alumina (Al2O3) ceramic | [View](https://mstchip.com/store/ic-package-lids/PCLID0303) |
+| `PCLID0404` | B-stage adhesive ceramic flat lid | 3.90 x 3.90 mm | Black alumina (Al2O3) ceramic | [View](https://mstchip.com/store/ic-package-lids/PCLID0404) |
+| `PCLID0505` | B-stage adhesive ceramic flat lid | 4.90 x 4.90 mm | Black alumina (Al2O3) ceramic | [View](https://mstchip.com/store/ic-package-lids/PCLID0505) |
+| `PCLID0606` | B-stage adhesive ceramic flat lid | 5.90 x 5.90 mm | Black alumina (Al2O3) ceramic | [View](https://mstchip.com/store/ic-package-lids/PCLID0606) |
+| `PCLID0707` | B-stage adhesive ceramic flat lid | 6.90 x 6.90 mm | Black alumina (Al2O3) ceramic | [View](https://mstchip.com/store/ic-package-lids/PCLID0707) |
+| `PCLID0808` | B-stage adhesive ceramic flat lid | 7.90 x 7.90 mm | Black alumina (Al2O3) ceramic | [View](https://mstchip.com/store/ic-package-lids/PCLID0808) |
+| `PCLID0909` | B-stage adhesive ceramic flat lid | 8.90 x 8.90 mm | Black alumina (Al2O3) ceramic | [View](https://mstchip.com/store/ic-package-lids/PCLID0909) |
+| `PCLID1010` | B-stage adhesive ceramic flat lid | 9.90 x 9.90 mm | Black alumina (Al2O3) ceramic | [View](https://mstchip.com/store/ic-package-lids/PCLID1010) |
+| `PCLID1212` | B-stage adhesive ceramic flat lid | 11.85 x 11.85 mm | Black alumina (Al2O3) ceramic | [View](https://mstchip.com/store/ic-package-lids/PCLID1212) |
+| `QFN77LIDKAU` | Kovar flat lid with Au80Sn20 solder | 6.90 x 6.90 mm | - | [View](https://mstchip.com/store/ic-package-lids/QFN77LIDKAU) |
+
+## 3. Compatible QFN / QFP / SOIC Test & Burn-In Sockets (`8` models)
+
+| Socket Code | OEM Model | Target Package | Dimensions | Contact & Socket Spec | Spec Page |
+|---|---|---|---|---|---|
+| `SKT-QFN16-3X3` | `16QN50S23030` | Plastronics (Smiths Interconnect) QFN16 | Body 3 × 3 mm | 0.5 mm pitch; lidded clamshell; spring-probe contacts | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFN16-3X3) |
+| `SKT-QFN24-4X4` | `24QN50S14040` | Plastronics (Smiths Interconnect) QFN24 | Body 4 × 4 mm | 0.5 mm pitch; lidded clamshell; spring-probe contacts | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFN24-4X4) |
+| `SKT-QFN32-5X5` | `32QN50S15050` | Plastronics (Smiths Interconnect) QFN32 | Body 5 × 5 mm | 0.5 mm pitch; lidded clamshell; spring-probe contacts | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFN32-5X5) |
+| `SKT-QFN48-6X6` | `48QN40TS16060` | Plastronics (Smiths Interconnect) QFN48 | Body 6 × 6 mm | 0.4 mm pitch; lidded clamshell; spring-probe contacts | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFN48-6X6) |
+| `SKT-QFN48-7X7` | `48QN50S17070` | Plastronics (Smiths Interconnect) QFN48 | Body 7 × 7 mm | 0.5 mm pitch; lidded clamshell; spring-probe contacts | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFN48-7X7) |
+| `SKT-QFN64-9X9` | `64QN50S19090` | Plastronics (Smiths Interconnect) QFN64 | Body 9 × 9 mm | 0.5 mm pitch; lidded clamshell; spring-probe contacts | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFN64-9X9) |
+| `SKT-QFP64-BURN` | `OTQ-64-0.5-01` | Enplas QFP64 (LQFP/TQFP) | Body 10 × 10 mm | 0.5 mm pitch; open-top pinch type | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFP64-BURN) |
+| `SKT-SOP8-DIP` | `70-0901 (DIL8W/SOIC8 ZIF 150mil)` | Elnec SOIC8 150 mil | Body 3.9 mm | 1.27 mm pitch; ZIF open-top; DIL8 plug | [View](https://mstchip.com/store/ic-test-sockets/SKT-SOP8-DIP) |
+
+## 4. Related Engineering Selection Guides
+
+- [Open-Cavity IC Packages Selection Guide](https://mstchip.com/buying-guides/empty-ic-packages-guide)
+- [Open-Cavity Package & Lid Sealing Guide (B-Stage Epoxy vs. AuSn Eutectic)](https://mstchip.com/buying-guides/open-cavity-ic-package-lid-selection)
+- [QFN Test Socket Selection Guide](https://mstchip.com/buying-guides/qfn-test-socket-guide)
+- [Configured Prototype Packaging Kits (Package + Lid + Socket)](https://mstchip.com/store/prototype-packaging-kits)
+
+Machine-readable CSV datasets: [`data/open-cavity-ic-packages.csv`](../data/open-cavity-ic-packages.csv) and [`data/ic-package-lids-and-sockets.csv`](../data/ic-package-lids-and-sockets.csv).
