@@ -4,6 +4,28 @@ Verified engineering reference matrix for bare-die prototyping, RF/MEMS evaluati
 
 > **Engineering note:** Always confirm die thickness, wire-bond loop height, pad layout, lid sealing process (B-stage epoxy vs. AuSn eutectic), and socket clamp force against the current assembly drawing before committing hardware. Data compiled from public catalog evidence at [mstchip.com/store/empty-ic-packages](https://mstchip.com/store/empty-ic-packages).
 
+## ALNP & ALNC Part-Number Decoding (Quick Lookup)
+
+Pre-molded air-cavity LCP QFN (`ALNP-*`) and HTCC ceramic (`ALNC-*`) part numbers follow `PREFIX-<leads>-<body_mm>-<pitch_tenths>[suffix]`:
+
+- **Prefix**: `ALNP` = pre-molded LCP air-cavity QFN package; `ALNC` = HTCC ceramic open-cavity package.
+- **Pitch field**: tenths of a millimeter (`4` = `0.4 mm`, `5` = `0.5 mm`, `6.5` = `0.65 mm`, `8` = `0.8 mm`, `10` = `1.0 mm`).
+- **Suffixes**: `H` = deeper cavity (`1.25 mm` vs. standard `0.65 mm` for taller die / multi-tier wire loops); `F` = thin/shallow cavity (`0.25 mm`); `C` = ceramic QFN variant.
+
+### High-Demand Matched Prototype Sets (Package + Lid + Test Socket)
+
+| Footprint | Package | Cavity Depth | Candidate Lid | Candidate Clamshell Socket |
+|---|---|---|---|---|
+| 3 × 3 mm (QFN16, 0.5 mm) | [`ALNP-16-3-5`](https://mstchip.com/store/empty-ic-packages/ALNP-16-3-5) | 0.65 mm | [`PCLID0303`](https://mstchip.com/store/ic-package-lids/PCLID0303) (B-stage alumina) | [`SKT-QFN16-3X3`](https://mstchip.com/store/ic-test-sockets/SKT-QFN16-3X3) (`16QN50S23030`) |
+| 4 × 4 mm (QFN24, 0.5 mm) | [`ALNP-24-4-5`](https://mstchip.com/store/empty-ic-packages/ALNP-24-4-5) | 0.65 mm | [`PCLID0404`](https://mstchip.com/store/ic-package-lids/PCLID0404) (B-stage alumina) | [`SKT-QFN24-4X4`](https://mstchip.com/store/ic-test-sockets/SKT-QFN24-4X4) (`24QN50S14040`) |
+| 5 × 5 mm (QFN32, 0.5 mm) | [`ALNP-32-5-5`](https://mstchip.com/store/empty-ic-packages/ALNP-32-5-5) / [`ALNP-32-5-5H`](https://mstchip.com/store/empty-ic-packages/ALNP-32-5-5H) | 0.65 / 1.25 mm | [`PCLID0505`](https://mstchip.com/store/ic-package-lids/PCLID0505) (B-stage alumina) | [`SKT-QFN32-5X5`](https://mstchip.com/store/ic-test-sockets/SKT-QFN32-5X5) (`32QN50S15050`) |
+| 7 × 7 mm (QFN48, 0.5 mm, LCP) | [`ALNP-48-7-5H`](https://mstchip.com/store/empty-ic-packages/ALNP-48-7-5H) | 1.25 mm | [`PCLID0707`](https://mstchip.com/store/ic-package-lids/PCLID0707) (B-stage alumina) | [`SKT-QFN48-7X7`](https://mstchip.com/store/ic-test-sockets/SKT-QFN48-7X7) (`48QN50S17070`) |
+| 7 × 7 mm (CQFN48, 0.5 mm, HTCC) | [`ALNC-48-7-5C`](https://mstchip.com/store/empty-ic-packages/ALNC-48-7-5C) | 0.50 mm | [`QFN77LIDKAU`](https://mstchip.com/store/ic-package-lids/QFN77LIDKAU) (Au80Sn20 Kovar) | [`SKT-QFN48-7X7`](https://mstchip.com/store/ic-test-sockets/SKT-QFN48-7X7) (`48QN50S17070`) |
+| 9 × 9 mm (QFN64, 0.5 mm) | [`ALNP-64-9-5H`](https://mstchip.com/store/empty-ic-packages/ALNP-64-9-5H) | 1.25 mm | [`PCLID0909`](https://mstchip.com/store/ic-package-lids/PCLID0909) (B-stage alumina) | [`SKT-QFN64-9X9`](https://mstchip.com/store/ic-test-sockets/SKT-QFN64-9X9) (`64QN50S19090`) |
+| 12 × 12 mm (QFN100, 0.4 mm) | [`ALNP-100-12-4H`](https://mstchip.com/store/empty-ic-packages/ALNP-100-12-4H) | 1.25 mm | [`PCLID1212`](https://mstchip.com/store/ic-package-lids/PCLID1212) (B-stage alumina) | Drawing-matched RFQ |
+
+Configure matched packages, lids, and sockets in one request: [mstchip.com/store/prototype-packaging-kits](https://mstchip.com/store/prototype-packaging-kits) · Browse all [Kovar & ceramic IC package lids](https://mstchip.com/store/ic-package-lids) · Browse all [QFN/QFP test & burn-in sockets](https://mstchip.com/store/ic-test-sockets).
+
 ## 1. Empty Open-Cavity IC Packages (`42` published outlines)
 
 | Package Code | Body Size | Leads | Pitch | Cavity Depth | Nominal Die-Attach Area | Material / Process | Candidate Lid | Candidate Socket | Spec Page |
@@ -64,7 +86,7 @@ Verified engineering reference matrix for bare-die prototyping, RF/MEMS evaluati
 | `PCLID0909` | B-stage adhesive ceramic flat lid | 8.90 x 8.90 mm | Black alumina (Al2O3) ceramic | [View](https://mstchip.com/store/ic-package-lids/PCLID0909) |
 | `PCLID1010` | B-stage adhesive ceramic flat lid | 9.90 x 9.90 mm | Black alumina (Al2O3) ceramic | [View](https://mstchip.com/store/ic-package-lids/PCLID1010) |
 | `PCLID1212` | B-stage adhesive ceramic flat lid | 11.85 x 11.85 mm | Black alumina (Al2O3) ceramic | [View](https://mstchip.com/store/ic-package-lids/PCLID1212) |
-| `QFN77LIDKAU` | Kovar flat lid with Au80Sn20 solder | 6.90 x 6.90 mm | - | [View](https://mstchip.com/store/ic-package-lids/QFN77LIDKAU) |
+| `QFN77LIDKAU` | Kovar flat lid with Au80Sn20 solder | 6.90 x 6.90 mm | Kovar (Fe-Ni-Co) with Au80Sn20 eutectic solder preform | [View](https://mstchip.com/store/ic-package-lids/QFN77LIDKAU) |
 
 ## 3. Compatible QFN / QFP / SOIC Test & Burn-In Sockets (`8` models)
 

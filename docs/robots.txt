@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mst-sg.github.io/semiconductor-prototyping-reference/sitemap.xml

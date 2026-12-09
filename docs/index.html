@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Semiconductor Prototyping Reference: ALNP Open-Cavity QFN, Kovar Lids, Test Sockets &amp; SECS/GEM | MST</title>
+  <meta name="description" content="Open CC-BY-4.0 engineering tables and CSV datasets for ALNP/ALNC open-cavity QFN packages, Kovar AuSn &amp; ceramic lids, Plastronics QN test sockets, molded power inductor cross-references, AS568 FFKM O-rings, silicon chamber parts, and SECS/GEM PLC gateways." />
+  <link rel="canonical" href="https://mst-sg.github.io/semiconductor-prototyping-reference/" />
+  <meta name="robots" content="index,follow" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Semiconductor Prototyping & Fab Consumables Engineering Reference Tables",
+    "description": "Open Markdown and CSV reference tables for ALNP/ALNC open-cavity IC packages, Kovar and ceramic lids, QFN/QFP test sockets, molded power inductor cross-references, AS568 FFKM O-rings, monocrystalline silicon chamber parts, and SECS/GEM PLC interface hardware.",
+    "url": "https://mst-sg.github.io/semiconductor-prototyping-reference/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "creator": {
+      "@type": "Organization",
+      "name": "Moore Solution Technology Pte. Ltd.",
+      "url": "https://mst-sg.com",
+      "sameAs": [
+        "https://mstchip.com",
+        "https://github.com/mst-sg",
+        "https://www.linkedin.com/company/mst-sg/",
+        "https://x.com/MST_SG_Official"
+      ]
+    }
+  }
+  </script>
+  <style>
+    :root { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --accent: #0f4c81; --border: #e2e8f0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 15px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--text); background: var(--bg); }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 28px; margin-bottom: 24px; }
+    h1 { margin: 0 0 10px; font-size: 26px; line-height: 1.25; }
+    h2 { margin: 28px 0 12px; font-size: 20px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    p { margin: 0 0 12px; color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; margin: 18px 0 28px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 18px; }
+    .card h3 { margin: 0 0 8px; font-size: 16px; }
+    .card p { font-size: 14px; margin-bottom: 10px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; font-size: 13px; font-weight: 600; }
+    table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; font-size: 13.5px; margin: 12px 0 24px; }
+    th, td { padding: 9px 11px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { background: #f1f5f9; font-weight: 600; color: var(--text); }
+    code { background: #f1f5f9; padding: 2px 5px; border-radius: 4px; font-size: 12.5px; }
+    footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Semiconductor Prototyping &amp; Fab Consumables Engineering Reference</h1>
+      <p>Open, machine-readable engineering tables (CC-BY-4.0) maintained by <strong>Moore Solution Technology Pte. Ltd. (MST, Singapore UEN 202315239E)</strong> from published drawings and catalog specifications at <a href="https://mstchip.com/">mstchip.com</a>.</p>
+      <div class="links">
+        <a href="https://mstchip.com/store/empty-ic-packages">ALNP &amp; ALNC Empty IC Packages</a>
+        <a href="https://mstchip.com/store/ic-package-lids">Kovar &amp; Ceramic IC Lids</a>
+        <a href="https://mstchip.com/store/ic-test-sockets">QFN / QFP Test Sockets</a>
+        <a href="https://mstchip.com/store/prototype-packaging-kits">Prototype Packaging Kits</a>
+        <a href="https://mstchip.com/alternatives">Power Inductor Cross-References</a>
+        <a href="https://mstchip.com/store/secs-gem-interface-hardware">SECS/GEM PLC Gateways</a>
+        <a href="https://mstchip.com/store/silicon-parts">Silicon Chamber Parts</a>
+        <a href="https://mstchip.com/mpw">Mature-Node MPW Shuttles</a>
+        <a href="https://github.com/mst-sg/semiconductor-prototyping-reference">GitHub Repository (Markdown + CSV)</a>
+      </div>
+    </header>
+
+    <h2>1. Matched ALNP / ALNC Open-Cavity QFN Sets (Package + Lid + Socket)</h2>
+    <p>Part numbering for pre-molded LCP air-cavity QFN (<code>ALNP</code>) and HTCC ceramic (<code>ALNC</code>) follows <code>PREFIX-&lt;leads&gt;-&lt;body_mm&gt;-&lt;pitch_tenths&gt;[suffix]</code>, where suffix <code>H</code> denotes a 1.25 mm deep cavity vs. standard 0.65 mm. Always confirm final mechanical drawings and die/wire-loop clearances before assembly.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Footprint</th>
+          <th>Package Code</th>
+          <th>Cavity Depth</th>
+          <th>Candidate Lid</th>
+          <th>Candidate Clamshell Socket</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>3 &times; 3 mm (QFN16, 0.5 mm)</td>
+          <td><a href="https://mstchip.com/store/empty-ic-packages/ALNP-16-3-5"><code>ALNP-16-3-5</code></a></td>
+          <td>0.65 mm</td>
+          <td><a href="https://mstchip.com/store/ic-package-lids/PCLID0303"><code>PCLID0303</code></a> (B-stage alumina)</td>
+          <td><a href="https://mstchip.com/store/ic-test-sockets/SKT-QFN16-3X3"><code>SKT-QFN16-3X3</code></a> (16QN50S23030)</td>
+        </tr>
+        <tr>
+          <td>4 &times; 4 mm (QFN24, 0.5 mm)</td>
+          <td><a href="https://mstchip.com/store/empty-ic-packages/ALNP-24-4-5"><code>ALNP-24-4-5</code></a></td>
+          <td>0.65 mm</td>
+          <td><a href="https://mstchip.com/store/ic-package-lids/PCLID0404"><code>PCLID0404</code></a> (B-stage alumina)</td>
+          <td><a href="https://mstchip.com/store/ic-test-sockets/SKT-QFN24-4X4"><code>SKT-QFN24-4X4</code></a> (24QN50S14040)</td>
+        </tr>
+        <tr>
+          <td>5 &times; 5 mm (QFN32, 0.5 mm)</td>
+          <td><a href="https://mstchip.com/store/empty-ic-packages/ALNP-32-5-5"><code>ALNP-32-5-5</code></a> / <a href="https://mstchip.com/store/empty-ic-packages/ALNP-32-5-5H"><code>ALNP-32-5-5H</code></a></td>
+          <td>0.65 / 1.25 mm</td>
+          <td><a href="https://mstchip.com/store/ic-package-lids/PCLID0505"><code>PCLID0505</code></a> (B-stage alumina)</td>
+          <td><a href="https://mstchip.com/store/ic-test-sockets/SKT-QFN32-5X5"><code>SKT-QFN32-5X5</code></a> (32QN50S15050)</td>
+        </tr>
+        <tr>
+          <td>7 &times; 7 mm (QFN48, 0.5 mm, LCP)</td>
+          <td><a href="https://mstchip.com/store/empty-ic-packages/ALNP-48-7-5H"><code>ALNP-48-7-5H</code></a></td>
+          <td>1.25 mm</td>
+          <td><a href="https://mstchip.com/store/ic-package-lids/PCLID0707"><code>PCLID0707</code></a> (B-stage alumina)</td>
+          <td><a href="https://mstchip.com/store/ic-test-sockets/SKT-QFN48-7X7"><code>SKT-QFN48-7X7</code></a> (48QN50S17070)</td>
+        </tr>
+        <tr>
+          <td>7 &times; 7 mm (CQFN48, 0.5 mm, HTCC)</td>
+          <td><a href="https://mstchip.com/store/empty-ic-packages/ALNC-48-7-5C"><code>ALNC-48-7-5C</code></a></td>
+          <td>0.50 mm</td>
+          <td><a href="https://mstchip.com/store/ic-package-lids/QFN77LIDKAU"><code>QFN77LIDKAU</code></a> (Au80Sn20 Kovar)</td>
+          <td><a href="https://mstchip.com/store/ic-test-sockets/SKT-QFN48-7X7"><code>SKT-QFN48-7X7</code></a> (48QN50S17070)</td>
+        </tr>
+        <tr>
+          <td>9 &times; 9 mm (QFN64, 0.5 mm)</td>
+          <td><a href="https://mstchip.com/store/empty-ic-packages/ALNP-64-9-5H"><code>ALNP-64-9-5H</code></a></td>
+          <td>1.25 mm</td>
+          <td><a href="https://mstchip.com/store/ic-package-lids/PCLID0909"><code>PCLID0909</code></a> (B-stage alumina)</td>
+          <td><a href="https://mstchip.com/store/ic-test-sockets/SKT-QFN64-9X9"><code>SKT-QFN64-9X9</code></a> (64QN50S19090)</td>
+        </tr>
+        <tr>
+          <td>12 &times; 12 mm (QFN100, 0.4 mm)</td>
+          <td><a href="https://mstchip.com/store/empty-ic-packages/ALNP-100-12-4H"><code>ALNP-100-12-4H</code></a></td>
+          <td>1.25 mm</td>
+          <td><a href="https://mstchip.com/store/ic-package-lids/PCLID1212"><code>PCLID1212</code></a> (B-stage alumina)</td>
+          <td>Drawing-matched RFQ</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>2. Full Reference Datasets &amp; Engineering Guides</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Open-Cavity IC Packages, Lids &amp; Sockets</h3>
+        <p>42 published open-cavity outlines (ALNP, ALNC, CQFP, CSOP, CSMD, BGA), 10 ceramic/Kovar lids, and 8 Plastronics/Enplas/Elnec test sockets.</p>
+        <div class="links">
+          <a href="https://github.com/mst-sg/semiconductor-prototyping-reference/blob/main/tables/open-cavity-ic-packages-lids-sockets.md">Full Markdown Table</a>
+          <a href="https://mstchip.com/buying-guides/open-cavity-lcp-qfn-vs-ceramic-cqfn-cqfp">LCP vs. Ceramic Guide</a>
+          <a href="https://mstchip.com/buying-guides/ceramic-b-stage-vs-ausn-kovar-ic-package-lids">Lid Sealing Guide</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Molded Power Inductor Cross-Reference</h3>
+        <p>569 datasheet-screened Coilcraft XAL/XGL, Vishay IHLP, Bourns SRP, W&uuml;rth, and Cyntec candidate alternatives to MAZO molded power inductors.</p>
+        <div class="links">
+          <a href="https://github.com/mst-sg/semiconductor-prototyping-reference/blob/main/tables/power-inductor-cross-reference.md">569-Row Table</a>
+          <a href="https://mstchip.com/alternatives/XAL4020-221MEC">XAL4020-221MEC Alt</a>
+          <a href="https://mstchip.com/alternatives/XAL4020-222MEC">XAL4020-222MEC Alt</a>
+          <a href="https://mstchip.com/tools/mazo-inductor-selector">Interactive Selector</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>SECS/GEM PLC Gateways &amp; Interface Hardware</h3>
+        <p>SEMI E4/E5/E30/E37 protocol layering checklist and DIN-rail RS-232/RS-485/Modbus-to-Ethernet hardware for legacy fab tool integration.</p>
+        <div class="links">
+          <a href="https://github.com/mst-sg/semiconductor-prototyping-reference/blob/main/tables/secs-gem-plc-gateway-checklist.md">Gateway Checklist</a>
+          <a href="https://mstchip.com/store/secs-gem-interface-hardware">Hardware Catalog</a>
+          <a href="https://mstchip.com/services/secs-gem-integration">Integration Inquiry</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Monocrystalline Silicon Chamber Parts &amp; Boats</h3>
+        <p>Plasma-etch silicon focus rings, edge rings, showerheads, and 200 mm vertical diffusion furnace boats (Silicon vs. Quartz vs. SiC).</p>
+        <div class="links">
+          <a href="https://github.com/mst-sg/semiconductor-prototyping-reference/blob/main/tables/silicon-chamber-parts-and-diffusion-boats.md">Reference Table</a>
+          <a href="https://mstchip.com/store/silicon-parts">Silicon Parts Catalog</a>
+          <a href="https://mstchip.com/buying-guides/silicon-focus-ring-edge-ring-plasma-etch-guide">Focus Ring Guide</a>
+          <a href="https://mstchip.com/buying-guides/silicon-boat-vs-quartz-vs-sic-diffusion-furnace">Wafer Boat Guide</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>AS568 FFKM &amp; FKM Semiconductor O-Rings</h3>
+        <p>72 published AS568 dash sizes plus plasma-etch, CVD/ALD, wet-bench, and vacuum foreline elastomer media screening notes.</p>
+        <div class="links">
+          <a href="https://github.com/mst-sg/semiconductor-prototyping-reference/blob/main/tables/as568-semiconductor-o-rings.md">72-Size Table</a>
+          <a href="https://mstchip.com/store/as568-o-rings">AS568 Catalog</a>
+          <a href="https://mstchip.com/buying-guides/as568-o-ring-size-material-guide">AS568 Size &amp; Material Guide</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Mature-Node MPW Shuttle Planning (2027)</h3>
+        <p>Non-confidential MPW shuttle feasibility planning for 55 nm, 90 nm, 110 nm, 180 nm, and 350 nm tapeouts with packaging and socket bring-up.</p>
+        <div class="links">
+          <a href="https://mstchip.com/mpw">MPW Hub</a>
+          <a href="https://mstchip.com/mpw/guides/2027-mature-node-mpw-schedule">2027 MPW Schedule Guide</a>
+          <a href="https://mstchip.com/buying-guides">All Buying Guides</a>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      Published under <a href="https://github.com/mst-sg/semiconductor-prototyping-reference/blob/main/LICENSE">CC-BY-4.0</a> by
+      <a href="https://mst-sg.com/">Moore Solution Technology Pte. Ltd.</a> (Singapore UEN 202315239E) &middot;
+      Engineering Store: <a href="https://mstchip.com/">mstchip.com</a> &middot;
+      <a href="https://www.linkedin.com/company/mst-sg/">LinkedIn</a> &middot;
+      <a href="https://x.com/MST_SG_Official">X</a>
+    </footer>
+  </div>
+</body>
+</html>
