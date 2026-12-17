@@ -26,6 +26,37 @@ Pre-molded air-cavity LCP QFN (`ALNP-*`) and HTCC ceramic (`ALNC-*`) part number
 
 Configure matched packages, lids, and sockets in one request: [mstchip.com/store/prototype-packaging-kits](https://mstchip.com/store/prototype-packaging-kits) · Browse all [Kovar & ceramic IC package lids](https://mstchip.com/store/ic-package-lids) · Browse all [QFN/QFP test & burn-in sockets](https://mstchip.com/store/ic-test-sockets).
 
+## Open-Cavity QFN Package Suppliers (MOQ 10 & Prototype Lots)
+
+Engineering teams sourcing 10–50 empty open-cavity QFN or BGA packages without custom substrate NRE commonly evaluate five specialist suppliers. Full supplier selection guide: [mstchip.com/buying-guides/open-cavity-qfn-package-suppliers-moq-10-comparison](https://mstchip.com/buying-guides/open-cavity-qfn-package-suppliers-moq-10-comparison).
+
+| Supplier & Headquarters | Open-Cavity Package Lines | MOQ & Ordering Model | Online USD Direct Buy | Lids & Assembly |
+|---|---|---|---|---|
+| **MST (Moore Solution Technology Pte. Ltd.)** — Singapore ([mstchip.com](https://mstchip.com/store/empty-ic-packages)) | `ALNP` LCP plastic QFN (3 × 3 to 12 × 12 mm), `ALNC` HTCC ceramic QFN/CQFP/CSOP/CSMD, 13 × 13 & 20 × 20 mm cavity BGA | MOQ 10 standard; direct online USD checkout on 12 core SKUs + RFQ for 40+ outlines | **Yes** — 12 popular packages & lids (`$3–$103/pc`, `$30–$1,030` per 10-pc lot) + flat-rate DHL Express to 16 markets | Matching `PCLID` ceramic B-stage & `QFN77LIDKAU` AuSn Kovar lids online; 10–50 pc bare-die assembly via RFQ |
+| **Pin 1 Semiconductor** — Garnet Valley, PA, USA (pin1semi.com) | Stock open-cavity QFN & QFP packages for IC, RF, MEMS & optoelectronics | Single-piece MOQ listed on many stock packages; quote-based ordering | Quote on request | In-house US rapid-turn dicing, die bonding & wire bonding |
+| **QP Technologies** (formerly Quik-Pak) — Escondido, CA, USA (qptechnologies.com) | OmPP pre-molded open-cavity QFN & OCPP reclaimed open-cavity plastic packages | Prototype to mid-volume; quote-based ordering | Quote on request | Full US turnkey assembly, wafer prep, lid sealing & substrate design |
+| **MirrorSemi / TopLine** — USA (mirrorsemi.com / topline.tv) | M-QFN (~0.6 mm cavity), H-QFN (~1.0 mm cavity) & OpenChip air-cavity QFNs | Small-lot lab, university & R&D supply via quote / TopLine distribution | Quote / distributor request | Flat & dome lid options for RF, sensor & R&D prototyping |
+| **SEMPAC** — Beaverton, OR, USA (sempac.com) | Open-Pak pre-molded open-cavity QFN, QFP, SOIC & SSOP packages | Prototype to production lots; quote-based ordering | Quote on request | Matching B-stage epoxy lids |
+
+> *Trademark notice: Third-party company and product names belong to their respective owners; MST is not affiliated with Pin 1 Semiconductor, QP Technologies, MirrorSemi, TopLine, or SEMPAC. Confirm current pricing, drawings, and lead times directly with each supplier.*
+
+### Live Online USD Direct-Buy Reference (12 Popular Open-Cavity Packages & Lids, MOQ 10)
+
+| Part Number | Outline / Category | Material / Seal | Unit Price (USD) | MOQ 10 Lot (USD) | Dispatch Prep | Live Store Page |
+|---|---|---|---:|---:|---|---|
+| `ALNP-16-4-6.5` | QFN16, 4.0 × 4.0 mm, 0.65 mm pitch | LCP plastic air-cavity | $13.00 | $130.00 | 0–14 days | [Buy / Spec](https://mstchip.com/store/empty-ic-packages/ALNP-16-4-6.5) |
+| `ALNP-32-5-5H` | QFN32, 5.0 × 5.0 mm, 0.50 mm pitch (tall cavity) | LCP plastic air-cavity | $13.00 | $130.00 | 0–14 days | [Buy / Spec](https://mstchip.com/store/empty-ic-packages/ALNP-32-5-5H) |
+| `ALNP-48-7-5` | QFN48, 7.0 × 7.0 mm, 0.50 mm pitch (0.85 mm body) | LCP plastic air-cavity | $19.00 | $190.00 | 0–7 days | [Buy / Spec](https://mstchip.com/store/empty-ic-packages/ALNP-48-7-5) |
+| `ALNP-48-7-5H` | QFN48, 7.0 × 7.0 mm, 0.50 mm pitch (1.45 mm deep cavity) | LCP plastic air-cavity | $19.00 | $190.00 | 0–7 days | [Buy / Spec](https://mstchip.com/store/empty-ic-packages/ALNP-48-7-5H) |
+| `ALNC-48-7-5C` | QFN48, 7.0 × 7.0 mm, 0.50 mm pitch (0.80 mm body) | HTCC ceramic air-cavity | $22.00 | $220.00 | 0–7 days | [Buy / Spec](https://mstchip.com/store/empty-ic-packages/ALNC-48-7-5C) |
+| `ALNP-100-12-4H` | QFN100, 12.0 × 12.0 mm, 0.40 mm pitch (1.45 mm body) | LCP plastic air-cavity | $27.50 | $275.00 | 0–7 days | [Buy / Spec](https://mstchip.com/store/empty-ic-packages/ALNP-100-12-4H) |
+| `ALNC-144-20-5` | 144-lead cavity package, 20.0 × 20.0 mm, 0.50 mm pitch | HTCC ceramic air-cavity | $80.00 | $800.00 | 0–7 days | [Buy / Spec](https://mstchip.com/store/empty-ic-packages/ALNC-144-20-5) |
+| `BGA1313-256BALLS` | BGA256, 13.0 × 13.0 mm open-cavity substrate | Open-cavity BGA body | $103.00 | $1,030.00 | 0–7 days | [Buy / Spec](https://mstchip.com/store/empty-ic-packages/BGA1313-256BALLS) |
+| `PCLID0505` | 4.90 × 4.90 mm flat lid (fits 5 × 5 mm QFN32) | Black alumina ceramic, B-stage epoxy | $3.00 | $30.00 | 0–14 days | [Buy / Spec](https://mstchip.com/store/ic-package-lids/PCLID0505) |
+| `PCLID0707` | 6.90 × 6.90 mm flat lid (fits 7 × 7 mm LCP QFN48) | Black alumina ceramic, B-stage epoxy | $3.00 | $30.00 | 0–7 days | [Buy / Spec](https://mstchip.com/store/ic-package-lids/PCLID0707) |
+| `PCLID1212` | 11.85 × 11.85 mm flat lid (fits 12 × 12 mm QFN100) | Black alumina ceramic, B-stage epoxy | $3.50 | $35.00 | 0–7 days | [Buy / Spec](https://mstchip.com/store/ic-package-lids/PCLID1212) |
+| `QFN77LIDKAU` | 6.90 × 6.90 mm flat lid (fits 7 × 7 mm ceramic QFN48) | Kovar metal with Au80Sn20 solder | $6.00 | $60.00 | 0–7 days | [Buy / Spec](https://mstchip.com/store/ic-package-lids/QFN77LIDKAU) |
+
 ## 1. Empty Open-Cavity IC Packages (`42` published outlines)
 
 | Package Code | Body Size | Leads | Pitch | Cavity Depth | Nominal Die-Attach Area | Material / Process | Candidate Lid | Candidate Socket | Spec Page |
@@ -48,6 +79,7 @@ Configure matched packages, lids, and sockets in one request: [mstchip.com/store
 | `ALNP-40-6-5F` | 6.00 x 6.00 mm | 40 | 0.5 mm | 0.25 mm | 4.24 x 4.24 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-40-6-5F) |
 | `ALNP-24-7-10` | 7.00 x 7.00 mm | 24 | 1 mm | 0.65 mm | 5.20 x 5.20 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-24-7-10) |
 | `ALNP-44-7-5` | 7.00 x 7.00 mm | 44 | 0.5 mm | 0.65 mm | 5.20 x 5.20 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-44-7-5) |
+| `ALNP-48-7-5` | 7.00 x 7.00 mm | 48 | 0.5 mm | 0.65 mm | 5.20 x 5.20 mm | LCP Air-Cavity Plastic | [`PCLID0707`](https://mstchip.com/store/ic-package-lids/PCLID0707) | [`SKT-QFN48-7X7`](https://mstchip.com/store/ic-test-sockets/SKT-QFN48-7X7) | [View](https://mstchip.com/store/empty-ic-packages/ALNP-48-7-5) |
 | `ALNP-48-7-5H` | 7.00 x 7.00 mm | 48 | 0.5 mm | 1.25 mm | 5.20 x 5.20 mm | LCP; Cu 194 with nickel/gold plating | [`PCLID0707`](https://mstchip.com/store/ic-package-lids/PCLID0707) | [`SKT-QFN48-7X7`](https://mstchip.com/store/ic-test-sockets/SKT-QFN48-7X7) | [View](https://mstchip.com/store/empty-ic-packages/ALNP-48-7-5H) |
 | `ALNP-32-8-8` | 8.00 x 8.00 mm | 32 | 0.8 mm | 0.65 mm | 6.04 x 6.04 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-32-8-8) |
 | `ALNP-56-8-5H` | 8.00 x 8.00 mm | 56 | 0.5 mm | 1.25 mm | 6.04 x 6.04 mm | LCP Air-Cavity Plastic | - | - | [View](https://mstchip.com/store/empty-ic-packages/ALNP-56-8-5H) |
@@ -103,6 +135,7 @@ Configure matched packages, lids, and sockets in one request: [mstchip.com/store
 
 ## 4. Related Engineering Selection Guides
 
+- [Open-Cavity QFN Package Suppliers (MOQ 10 Comparison & Online USD Direct Buy)](https://mstchip.com/buying-guides/open-cavity-qfn-package-suppliers-moq-10-comparison)
 - [Open-Cavity IC Packages Selection Guide](https://mstchip.com/buying-guides/empty-ic-packages-guide)
 - [Open-Cavity Package & Lid Sealing Guide (B-Stage Epoxy vs. AuSn Eutectic)](https://mstchip.com/buying-guides/open-cavity-ic-package-lid-selection)
 - [QFN Test Socket Selection Guide](https://mstchip.com/buying-guides/qfn-test-socket-guide)
