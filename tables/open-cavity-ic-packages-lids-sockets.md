@@ -16,12 +16,12 @@ Pre-molded air-cavity LCP QFN (`ALNP-*`) and HTCC ceramic (`ALNC-*`) part number
 
 | Footprint | Package | Cavity Depth | Candidate Lid | Candidate Clamshell Socket |
 |---|---|---|---|---|
-| 3 × 3 mm (QFN16, 0.5 mm) | [`ALNP-16-3-5`](https://mstchip.com/store/empty-ic-packages/ALNP-16-3-5) | 0.65 mm | [`PCLID0303`](https://mstchip.com/store/ic-package-lids/PCLID0303) (B-stage alumina) | [`SKT-QFN16-3X3`](https://mstchip.com/store/ic-test-sockets/SKT-QFN16-3X3) (`16QN50S23030`) |
-| 4 × 4 mm (QFN24, 0.5 mm) | [`ALNP-24-4-5`](https://mstchip.com/store/empty-ic-packages/ALNP-24-4-5) | 0.65 mm | [`PCLID0404`](https://mstchip.com/store/ic-package-lids/PCLID0404) (B-stage alumina) | [`SKT-QFN24-4X4`](https://mstchip.com/store/ic-test-sockets/SKT-QFN24-4X4) (`24QN50S14040`) |
-| 5 × 5 mm (QFN32, 0.5 mm) | [`ALNP-32-5-5`](https://mstchip.com/store/empty-ic-packages/ALNP-32-5-5) / [`ALNP-32-5-5H`](https://mstchip.com/store/empty-ic-packages/ALNP-32-5-5H) | 0.65 / 1.25 mm | [`PCLID0505`](https://mstchip.com/store/ic-package-lids/PCLID0505) (B-stage alumina) | [`SKT-QFN32-5X5`](https://mstchip.com/store/ic-test-sockets/SKT-QFN32-5X5) (`32QN50S15050`) |
-| 7 × 7 mm (QFN48, 0.5 mm, LCP) | [`ALNP-48-7-5H`](https://mstchip.com/store/empty-ic-packages/ALNP-48-7-5H) | 1.25 mm | [`PCLID0707`](https://mstchip.com/store/ic-package-lids/PCLID0707) (B-stage alumina) | [`SKT-QFN48-7X7`](https://mstchip.com/store/ic-test-sockets/SKT-QFN48-7X7) (`48QN50S17070`) |
-| 7 × 7 mm (CQFN48, 0.5 mm, HTCC) | [`ALNC-48-7-5C`](https://mstchip.com/store/empty-ic-packages/ALNC-48-7-5C) | 0.50 mm | [`QFN77LIDKAU`](https://mstchip.com/store/ic-package-lids/QFN77LIDKAU) (Au80Sn20 Kovar) | [`SKT-QFN48-7X7`](https://mstchip.com/store/ic-test-sockets/SKT-QFN48-7X7) (`48QN50S17070`) |
-| 9 × 9 mm (QFN64, 0.5 mm) | [`ALNP-64-9-5H`](https://mstchip.com/store/empty-ic-packages/ALNP-64-9-5H) | 1.25 mm | [`PCLID0909`](https://mstchip.com/store/ic-package-lids/PCLID0909) (B-stage alumina) | [`SKT-QFN64-9X9`](https://mstchip.com/store/ic-test-sockets/SKT-QFN64-9X9) (`64QN50S19090`) |
+| 3 × 3 mm (QFN16, 0.5 mm) | [`ALNP-16-3-5`](https://mstchip.com/store/empty-ic-packages/ALNP-16-3-5) | 0.65 mm | [`PCLID0303`](https://mstchip.com/store/ic-package-lids/PCLID0303) (B-stage alumina) | [`SKT-QFN16-3X3`](https://mstchip.com/store/ic-test-sockets/SKT-QFN16-3X3) (unbranded / custom RFQ) |
+| 4 × 4 mm (QFN24, 0.5 mm) | [`ALNP-24-4-5`](https://mstchip.com/store/empty-ic-packages/ALNP-24-4-5) | 0.65 mm | [`PCLID0404`](https://mstchip.com/store/ic-package-lids/PCLID0404) (B-stage alumina) | [`SKT-QFN24-4X4`](https://mstchip.com/store/ic-test-sockets/SKT-QFN24-4X4) (unbranded / custom RFQ) |
+| 5 × 5 mm (QFN32, 0.5 mm) | [`ALNP-32-5-5`](https://mstchip.com/store/empty-ic-packages/ALNP-32-5-5) / [`ALNP-32-5-5H`](https://mstchip.com/store/empty-ic-packages/ALNP-32-5-5H) | 0.65 / 1.25 mm | [`PCLID0505`](https://mstchip.com/store/ic-package-lids/PCLID0505) (B-stage alumina) | [`SKT-QFN32-5X5`](https://mstchip.com/store/ic-test-sockets/SKT-QFN32-5X5) (unbranded / custom RFQ) |
+| 7 × 7 mm (QFN48, 0.5 mm, LCP) | [`ALNP-48-7-5H`](https://mstchip.com/store/empty-ic-packages/ALNP-48-7-5H) | 1.25 mm | [`PCLID0707`](https://mstchip.com/store/ic-package-lids/PCLID0707) (B-stage alumina) | [`SKT-QFN48-7X7`](https://mstchip.com/store/ic-test-sockets/SKT-QFN48-7X7) (unbranded / custom RFQ) |
+| 7 × 7 mm (CQFN48, 0.5 mm, HTCC) | [`ALNC-48-7-5C`](https://mstchip.com/store/empty-ic-packages/ALNC-48-7-5C) | 0.50 mm | [`QFN77LIDKAU`](https://mstchip.com/store/ic-package-lids/QFN77LIDKAU) (Au80Sn20 Kovar) | [`SKT-QFN48-7X7`](https://mstchip.com/store/ic-test-sockets/SKT-QFN48-7X7) (unbranded / custom RFQ) |
+| 9 × 9 mm (QFN64, 0.5 mm) | [`ALNP-64-9-5H`](https://mstchip.com/store/empty-ic-packages/ALNP-64-9-5H) | 1.25 mm | [`PCLID0909`](https://mstchip.com/store/ic-package-lids/PCLID0909) (B-stage alumina) | [`SKT-QFN64-9X9`](https://mstchip.com/store/ic-test-sockets/SKT-QFN64-9X9) (unbranded / custom RFQ) |
 | 12 × 12 mm (QFN100, 0.4 mm) | [`ALNP-100-12-4H`](https://mstchip.com/store/empty-ic-packages/ALNP-100-12-4H) | 1.25 mm | [`PCLID1212`](https://mstchip.com/store/ic-package-lids/PCLID1212) (B-stage alumina) | Drawing-matched RFQ |
 
 Configure matched packages, lids, and sockets in one request: [mstchip.com/store/prototype-packaging-kits](https://mstchip.com/store/prototype-packaging-kits) · Browse all [Kovar & ceramic IC package lids](https://mstchip.com/store/ic-package-lids) · Browse all [QFN/QFP test & burn-in sockets](https://mstchip.com/store/ic-test-sockets).
@@ -120,18 +120,20 @@ Engineering teams sourcing 10–50 empty open-cavity QFN or BGA packages without
 | `PCLID1212` | B-stage adhesive ceramic flat lid | 11.85 x 11.85 mm | Black alumina (Al2O3) ceramic | [View](https://mstchip.com/store/ic-package-lids/PCLID1212) |
 | `QFN77LIDKAU` | Kovar flat lid with Au80Sn20 solder | 6.90 x 6.90 mm | Kovar (Fe-Ni-Co) with Au80Sn20 eutectic solder preform | [View](https://mstchip.com/store/ic-package-lids/QFN77LIDKAU) |
 
-## 3. Compatible QFN / QFP / SOIC Test & Burn-In Sockets (`8` models)
+## 3. Unbranded QFN / QFP / SOIC Test & Burn-In Sockets (`8` standard & custom drawing RFQ outlines)
 
-| Socket Code | OEM Model | Target Package | Dimensions | Contact & Socket Spec | Spec Page |
+> All listed test sockets are quoted **unbranded** as commercial-standard footprints or custom made-to-drawing fixtures from MOQ 1 (maker, mechanical drawing and contact ratings confirmed in the written quotation).
+
+| Socket RFQ Code | Supply Basis | Target Package | Dimensions | Contact & Socket Spec | Spec / RFQ Page |
 |---|---|---|---|---|---|
-| `SKT-QFN16-3X3` | `16QN50S23030` | Plastronics (Smiths Interconnect) QFN16 | Body 3 × 3 mm | 0.5 mm pitch; lidded clamshell; spring-probe contacts | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFN16-3X3) |
-| `SKT-QFN24-4X4` | `24QN50S14040` | Plastronics (Smiths Interconnect) QFN24 | Body 4 × 4 mm | 0.5 mm pitch; lidded clamshell; spring-probe contacts | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFN24-4X4) |
-| `SKT-QFN32-5X5` | `32QN50S15050` | Plastronics (Smiths Interconnect) QFN32 | Body 5 × 5 mm | 0.5 mm pitch; lidded clamshell; spring-probe contacts | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFN32-5X5) |
-| `SKT-QFN48-6X6` | `48QN40TS16060` | Plastronics (Smiths Interconnect) QFN48 | Body 6 × 6 mm | 0.4 mm pitch; lidded clamshell; spring-probe contacts | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFN48-6X6) |
-| `SKT-QFN48-7X7` | `48QN50S17070` | Plastronics (Smiths Interconnect) QFN48 | Body 7 × 7 mm | 0.5 mm pitch; lidded clamshell; spring-probe contacts | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFN48-7X7) |
-| `SKT-QFN64-9X9` | `64QN50S19090` | Plastronics (Smiths Interconnect) QFN64 | Body 9 × 9 mm | 0.5 mm pitch; lidded clamshell; spring-probe contacts | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFN64-9X9) |
-| `SKT-QFP64-BURN` | `OTQ-64-0.5-01` | Enplas QFP64 (LQFP/TQFP) | Body 10 × 10 mm | 0.5 mm pitch; open-top pinch type | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFP64-BURN) |
-| `SKT-SOP8-DIP` | `70-0901 (DIL8W/SOIC8 ZIF 150mil)` | Elnec SOIC8 150 mil | Body 3.9 mm | 1.27 mm pitch; ZIF open-top; DIL8 plug | [View](https://mstchip.com/store/ic-test-sockets/SKT-SOP8-DIP) |
+| `SKT-QFN16-3X3` | Standard / custom drawing RFQ | QFN16 | Body 3 × 3 mm | 0.5 mm pitch; lidded clamshell; BeCu contacts, Au over Ni | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFN16-3X3) |
+| `SKT-QFN24-4X4` | Standard / custom drawing RFQ | QFN24 | Body 4 × 4 mm | 0.5 mm pitch; lidded clamshell; BeCu contacts, Au over Ni | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFN24-4X4) |
+| `SKT-QFN32-5X5` | Standard / custom drawing RFQ | QFN32 | Body 5 × 5 mm | 0.5 mm pitch; lidded clamshell; BeCu contacts, Au over Ni | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFN32-5X5) |
+| `SKT-QFN48-6X6` | Standard / custom drawing RFQ | QFN48 | Body 6 × 6 mm | 0.4 mm pitch; lidded clamshell; BeCu contacts, Au over Ni | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFN48-6X6) |
+| `SKT-QFN48-7X7` | Standard / custom drawing RFQ | QFN48 | Body 7 × 7 mm | 0.5 mm pitch; lidded clamshell; BeCu contacts, Au over Ni | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFN48-7X7) |
+| `SKT-QFN64-9X9` | Standard / custom drawing RFQ | QFN64 | Body 9 × 9 mm | 0.5 mm pitch; lidded clamshell; BeCu contacts, Au over Ni | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFN64-9X9) |
+| `SKT-QFP64-BURN` | Standard / custom drawing RFQ | QFP64 (LQFP/TQFP) | Body 10 × 10 mm | 0.5 mm pitch; open-top pinch type | [View](https://mstchip.com/store/ic-test-sockets/SKT-QFP64-BURN) |
+| `SKT-SOP8-DIP` | Standard / custom drawing RFQ | SOIC8 150 mil | Body 3.9 mm | 1.27 mm pitch; ZIF open-top; DIP8 plug | [View](https://mstchip.com/store/ic-test-sockets/SKT-SOP8-DIP) |
 
 ## 4. Related Engineering Selection Guides
 
