@@ -1,43 +1,237 @@
 sku,type,body_mm,pins,pitch,cavity_depth,die_attach_area,material,candidate_lid,candidate_socket,reference_url
-ALNP-8-3-6.5,Empty plastic QFN package,3.00 x 3.00 mm,8,0.65 mm,0.65 mm,1.36 x 1.36 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-8-3-6.5
-ALNP-12-3-5,Empty plastic QFN package,3.00 x 3.00 mm,12,0.5 mm,0.65 mm,1.36 x 1.36 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-12-3-5
-ALNP-12-3-6.5,Empty plastic QFN package,3.00 x 3.00 mm,12,0.65 mm,0.65 mm,1.36 x 1.36 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-12-3-6.5
+ALNP-8-3-6.5,Empty plastic QFN package,3.00 x 3.00 mm,8,0.65 mm,0.65 mm,1.36 x 1.36 mm,LCP Air-Cavity Plastic,PCLID0303,-,https://mstchip.com/store/empty-ic-packages/ALNP-8-3-6.5
+ALNP-12-3-5,Empty plastic QFN package,3.00 x 3.00 mm,12,0.5 mm,0.65 mm,1.36 x 1.36 mm,LCP Air-Cavity Plastic,PCLID0303,-,https://mstchip.com/store/empty-ic-packages/ALNP-12-3-5
+ALNP-12-3-6.5,Empty plastic QFN package,3.00 x 3.00 mm,12,0.65 mm,0.65 mm,1.36 x 1.36 mm,LCP Air-Cavity Plastic,PCLID0303,-,https://mstchip.com/store/empty-ic-packages/ALNP-12-3-6.5
+ALNP-12-4-6.5,Empty plastic QFN package,4.00 x 4.00 mm,12,0.65 mm,0.65 mm,2.30 x 2.30 mm,LCP Air-Cavity Plastic,PCLID0404,-,https://mstchip.com/store/empty-ic-packages/ALNP-12-4-6.5
 ALNP-16-3-5,Empty plastic QFN package,3.00 x 3.00 mm,16,0.5 mm,0.65 mm,1.36 x 1.36 mm,LCP Air-Cavity Plastic,PCLID0303,SKT-QFN16-3X3,https://mstchip.com/store/empty-ic-packages/ALNP-16-3-5
-ALNP-12-4-6.5,Empty plastic QFN package,4.00 x 4.00 mm,12,0.65 mm,0.65 mm,2.30 x 2.30 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-12-4-6.5
-ALNP-16-4-6.5,Empty plastic QFN package,4.00 x 4.00 mm,16,0.65 mm,0.65 mm,2.30 x 2.30 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-16-4-6.5
-ALNP-20-4-5,Empty plastic QFN package,4.00 x 4.00 mm,20,0.5 mm,0.65 mm,2.30 x 2.30 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-20-4-5
+ALNP-16-4-6.5,Empty plastic QFN package,4.00 x 4.00 mm,16,0.65 mm,0.65 mm,2.30 x 2.30 mm,LCP Air-Cavity Plastic,PCLID0404,-,https://mstchip.com/store/empty-ic-packages/ALNP-16-4-6.5
+ALNP-20-4-5,Empty plastic QFN package,4.00 x 4.00 mm,20,0.5 mm,0.65 mm,2.30 x 2.30 mm,LCP Air-Cavity Plastic,PCLID0404,-,https://mstchip.com/store/empty-ic-packages/ALNP-20-4-5
 ALNP-24-4-5,Empty plastic QFN package,4.00 x 4.00 mm,24,0.5 mm,0.65 mm,2.30 x 2.30 mm,LCP Air-Cavity Plastic,PCLID0404,SKT-QFN24-4X4,https://mstchip.com/store/empty-ic-packages/ALNP-24-4-5
-ALNP-28-4-4,Empty plastic QFN package,4.00 x 4.00 mm,28,0.4 mm,0.65 mm,2.30 x 2.30 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-28-4-4
-ALNP-28-5-5,Empty plastic QFN package,5.00 x 5.00 mm,28,0.5 mm,0.65 mm,3.30 x 3.30 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-28-5-5
+ALNP-24-7-10,Empty plastic QFN package,7.00 x 7.00 mm,24,1 mm,0.65 mm,5.20 x 5.20 mm,LCP Air-Cavity Plastic,PCLID0707,-,https://mstchip.com/store/empty-ic-packages/ALNP-24-7-10
+ALNP-28-4-4,Empty plastic QFN package,4.00 x 4.00 mm,28,0.4 mm,0.65 mm,2.30 x 2.30 mm,LCP Air-Cavity Plastic,PCLID0404,-,https://mstchip.com/store/empty-ic-packages/ALNP-28-4-4
+ALNP-28-5-5,Empty plastic QFN package,5.00 x 5.00 mm,28,0.5 mm,0.65 mm,3.30 x 3.30 mm,LCP Air-Cavity Plastic,PCLID0505,-,https://mstchip.com/store/empty-ic-packages/ALNP-28-5-5
 ALNP-32-5-5,Empty plastic QFN package,5.00 x 5.00 mm,32,0.5 mm,0.65 mm,3.30 x 3.30 mm,LCP Air-Cavity Plastic,PCLID0505,SKT-QFN32-5X5,https://mstchip.com/store/empty-ic-packages/ALNP-32-5-5
 ALNP-32-5-5H,Empty plastic QFN package,5.00 x 5.00 mm,32,0.5 mm,1.25 mm,3.30 x 3.30 mm,LCP Air-Cavity Plastic,PCLID0505,SKT-QFN32-5X5,https://mstchip.com/store/empty-ic-packages/ALNP-32-5-5H
-ALNP-40-5-4,Empty plastic QFN package,5.00 x 5.00 mm,40,0.4 mm,0.65 mm,3.30 x 3.30 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-40-5-4
-ALNP-36-6-5,Empty plastic QFN package,6.00 x 6.00 mm,36,0.5 mm,0.65 mm,4.24 x 4.24 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-36-6-5
-ALNP-40-6-5H,Empty plastic QFN package,6.00 x 6.00 mm,40,0.5 mm,1.25 mm,4.24 x 4.24 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-40-6-5H
-ALNP-40-6-5F,Empty plastic QFN package,6.00 x 6.00 mm,40,0.5 mm,0.25 mm,4.24 x 4.24 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-40-6-5F
-ALNP-24-7-10,Empty plastic QFN package,7.00 x 7.00 mm,24,1 mm,0.65 mm,5.20 x 5.20 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-24-7-10
-ALNP-44-7-5,Empty plastic QFN package,7.00 x 7.00 mm,44,0.5 mm,0.65 mm,5.20 x 5.20 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-44-7-5
-ALNP-48-7-5H,Empty plastic QFN package,7.00 x 7.00 mm,48,0.5 mm,1.25 mm,5.20 x 5.20 mm,LCP; Cu 194 with nickel/gold plating,PCLID0707,SKT-QFN48-7X7,https://mstchip.com/store/empty-ic-packages/ALNP-48-7-5H
-ALNP-32-8-8,Empty plastic QFN package,8.00 x 8.00 mm,32,0.8 mm,0.65 mm,6.04 x 6.04 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-32-8-8
-ALNP-56-8-5H,Empty plastic QFN package,8.00 x 8.00 mm,56,0.5 mm,1.25 mm,6.04 x 6.04 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-56-8-5H
-ALNP-44-9-6.5,Empty plastic QFN package,9.00 x 9.00 mm,44,0.65 mm,0.65 mm,6.90 x 6.90 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-44-9-6.5
+ALNP-32-8-8,Empty plastic QFN package,8.00 x 8.00 mm,32,0.8 mm,0.65 mm,6.04 x 6.04 mm,LCP Air-Cavity Plastic,PCLID0808,-,https://mstchip.com/store/empty-ic-packages/ALNP-32-8-8
+ALNP-36-6-5,Empty plastic QFN package,6.00 x 6.00 mm,36,0.5 mm,0.65 mm,4.24 x 4.24 mm,LCP Air-Cavity Plastic,PCLID0606,-,https://mstchip.com/store/empty-ic-packages/ALNP-36-6-5
+ALNP-40-5-4,Empty plastic QFN package,5.00 x 5.00 mm,40,0.4 mm,0.65 mm,3.30 x 3.30 mm,LCP Air-Cavity Plastic,PCLID0505,-,https://mstchip.com/store/empty-ic-packages/ALNP-40-5-4
+ALNP-40-6-5F,Empty plastic QFN package,6.00 x 6.00 mm,40,0.5 mm,0.25 mm,4.24 x 4.24 mm,LCP Air-Cavity Plastic,PCLID0606,-,https://mstchip.com/store/empty-ic-packages/ALNP-40-6-5F
+ALNP-40-6-5H,Empty plastic QFN package,6.00 x 6.00 mm,40,0.5 mm,1.25 mm,4.24 x 4.24 mm,LCP Air-Cavity Plastic,PCLID0606,-,https://mstchip.com/store/empty-ic-packages/ALNP-40-6-5H
+ALNP-44-7-5,Empty plastic QFN package,7.00 x 7.00 mm,44,0.5 mm,0.65 mm,5.20 x 5.20 mm,LCP Air-Cavity Plastic,PCLID0707,-,https://mstchip.com/store/empty-ic-packages/ALNP-44-7-5
+ALNP-44-9-6.5,Empty plastic QFN package,9.00 x 9.00 mm,44,0.65 mm,0.65 mm,6.90 x 6.90 mm,LCP Air-Cavity Plastic,PCLID0909,-,https://mstchip.com/store/empty-ic-packages/ALNP-44-9-6.5
+ALNP-48-7-5,Empty LCP QFN48,7 x 7 mm,48,0.5 mm,0.65 mm,5.2 x 5.2 mm,LCP Air-Cavity Plastic,PCLID0707,SKT-QFN48-7X7,https://mstchip.com/store/empty-ic-packages/ALNP-48-7-5
+ALNP-48-7-5H,Empty plastic QFN package,7.00 x 7.00 mm,48,0.5 mm,1.25 mm,5.20 x 5.20 mm,LCP Air-Cavity Plastic,PCLID0707,SKT-QFN48-7X7,https://mstchip.com/store/empty-ic-packages/ALNP-48-7-5H
+ALNP-56-8-5H,Empty plastic QFN package,8.00 x 8.00 mm,56,0.5 mm,1.25 mm,6.04 x 6.04 mm,LCP Air-Cavity Plastic,PCLID0808,-,https://mstchip.com/store/empty-ic-packages/ALNP-56-8-5H
 ALNP-64-9-5H,Empty plastic QFN package,9.00 x 9.00 mm,64,0.5 mm,1.25 mm,6.90 x 6.90 mm,LCP Air-Cavity Plastic,PCLID0909,SKT-QFN64-9X9,https://mstchip.com/store/empty-ic-packages/ALNP-64-9-5H
-ALNP-72-10-5,Empty plastic QFN package,10.00 x 10.00 mm,72,0.5 mm,0.65 mm,7.80 x 7.80 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-72-10-5
-ALNP-88-10-4,Empty plastic QFN package,10.00 x 10.00 mm,88,0.4 mm,0.65 mm,7.80 x 7.80 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-88-10-4
-ALNP-96-10-4,Empty plastic QFN package,10.00 x 10.00 mm,96,0.4 mm,0.65 mm,7.80 x 7.80 mm,LCP Air-Cavity Plastic,-,-,https://mstchip.com/store/empty-ic-packages/ALNP-96-10-4
+ALNP-72-10-5,Empty plastic QFN package,10.00 x 10.00 mm,72,0.5 mm,0.65 mm,7.80 x 7.80 mm,LCP Air-Cavity Plastic,PCLID1010,-,https://mstchip.com/store/empty-ic-packages/ALNP-72-10-5
+ALNP-88-10-4,Empty plastic QFN package,10.00 x 10.00 mm,88,0.4 mm,0.65 mm,7.80 x 7.80 mm,LCP Air-Cavity Plastic,PCLID1010,-,https://mstchip.com/store/empty-ic-packages/ALNP-88-10-4
+ALNP-96-10-4,Empty plastic QFN package,10.00 x 10.00 mm,96,0.4 mm,0.65 mm,7.80 x 7.80 mm,LCP Air-Cavity Plastic,PCLID1010,-,https://mstchip.com/store/empty-ic-packages/ALNP-96-10-4
 ALNP-100-12-4H,Empty plastic QFN package,12.00 x 12.00 mm,100,0.4 mm,1.25 mm,9.00 x 9.00 mm,LCP Air-Cavity Plastic,PCLID1212,-,https://mstchip.com/store/empty-ic-packages/ALNP-100-12-4H
-CSMD-2-0.1,Empty HTCC CSMD ceramic package,6.00 x 3.50 mm,-,-,-,2.40 x 2.40 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSMD-2-0.1
-CSMD-2-0.2,Empty HTCC CSMD ceramic package,7.95 x 5.50 mm,-,-,-,3.20 x 3.00 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSMD-2-0.2
-CSMD-2-0.3,Empty HTCC CSMD ceramic package,8.00 x 6.00 mm,-,-,-,4.50 x 4.50 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSMD-2-0.3
-CSMD-3-0.5,Empty HTCC CSMD ceramic package,10.20 x 7.50 mm,-,-,-,5.40 x 4.05 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSMD-3-0.5
-CSMD-3-1.0,Empty HTCC CSMD ceramic package,15.88 x 11.43 mm,-,-,-,8.40 x 8.20 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSMD-3-1.0
-CSOP-08B,Empty HTCC CSOP ceramic package,11.00 x 11.00 mm,8,-,-,3.00 x 2.74 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSOP-08B
-CSOP-08U,Empty HTCC CSOP ceramic package,11.00 x 11.00 mm,8,-,-,3.00 x 2.74 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSOP-08U
-CSOP-10L,Empty HTCC CSOP ceramic package,12.50 x 12.25 mm,10,-,-,5.75 x 4.25 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSOP-10L
-CSOP-14,Empty HTCC CSOP ceramic package,16.80 x 15.50 mm,14,-,-,4.50 x 2.40 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSOP-14
-CSOP-24B,Empty HTCC CSOP ceramic package,21.00 x 17.60 mm,24,-,-,6.90 x 4.30 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSOP-24B
-BGA1313-256BALLS,Empty BGA cavity package,13.00 x 13.00 mm,256,0.7 mm,3 mm,8.00 x 8.00 mm,BGA Cavity,-,-,https://mstchip.com/store/empty-ic-packages/BGA1313-256BALLS
-BGA2020-512BALLS,Empty BGA cavity package,20.00 x 20.00 mm,512,0.7 mm,3 mm,16.00 x 16.00 mm,BGA Cavity,-,-,https://mstchip.com/store/empty-ic-packages/BGA2020-512BALLS
-ALNC-144-20-5,Empty IC cavity package,20.00 x 20.00 mm,144,0.5 mm,3 mm,16.00 x 16.00 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/ALNC-144-20-5
-CQFP144-01,Empty IC cavity package,19.00 x 19.00 mm,144,0.5 mm,1.5 mm,12.00 x 12.00 mm,HTCC Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CQFP144-01
-ALNC-48-7-5C,Empty HTCC ceramic QFN48 package,7.00 x 7.00 mm,48,0.5 mm,0.5 mm,5.00 x 5.00 mm,"Alumina (Al2O3), HTCC",QFN77LIDKAU,SKT-QFN48-7X7,https://mstchip.com/store/empty-ic-packages/ALNC-48-7-5C
+ALNC-48-7-5C,Empty HTCC ceramic QFN48 package,7.00 x 7.00 mm,48,0.5 mm,0.5 mm,5.00 x 5.00 mm,HTCC Alumina (Al2O3) Ceramic,QFN77LIDKAU,SKT-QFN48-7X7,https://mstchip.com/store/empty-ic-packages/ALNC-48-7-5C
+ALNC-144-20-5,Empty IC cavity package,20.00 x 20.00 mm,144,0.5 mm,3 mm,16.00 x 16.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/ALNC-144-20-5
+MST-CQFN8-3P4X3P4,RF/MMIC Open-Cavity Ceramic CQFN Package,3.40 x 3.40 mm,8,1 mm,-,1.00 x 1.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN8-3P4X3P4
+MST-CQFN12-3X3-8G,RF/MMIC Open-Cavity Ceramic CQFN Package,3.00 x 3.00 mm,12,-,-,1.30 x 1.30 mm,HTCC Alumina (Al2O3) Ceramic (DC-8 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN12-3X3-8G
+MST-CQFN12-5X5-8G,RF/MMIC Open-Cavity Ceramic CQFN Package,5.08 x 5.08 mm,12,-,-,2.78 x 2.78 mm,HTCC Alumina (Al2O3) Ceramic (DC-8 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN12-5X5-8G
+MST-CQFN12-7P6X7P6-14G,RF/MMIC Open-Cavity Ceramic CQFN Package,7.60 x 7.60 mm,12,-,-,5.80 x 5.80 mm,HTCC Alumina (Al2O3) Ceramic (DC-14 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN12-7P6X7P6-14G
+MST-CQFN13-4X4-30G,RF/MMIC Open-Cavity Ceramic CQFN Package,4.00 x 4.00 mm,13,-,-,1.70 x 1.70 mm,HTCC Alumina (Al2O3) Ceramic (DC-30 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN13-4X4-30G
+MST-CQFN14-5X5-30G,RF/MMIC Open-Cavity Ceramic CQFN Package,5.05 x 5.05 mm,14,-,-,2.70 x 2.70 mm,HTCC Alumina (Al2O3) Ceramic (DC-30 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN14-5X5-30G
+MST-CQFN16-3X3-10G,RF/MMIC Open-Cavity Ceramic CQFN Package,3.00 x 3.00 mm,16,-,-,1.20 x 1.20 mm,HTCC Alumina (Al2O3) Ceramic (DC-10 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN16-3X3-10G
+MST-CQFN16-4X4,RF/MMIC Open-Cavity Ceramic CQFN Package,4.00 x 4.00 mm,16,0.65 mm,-,2.00 x 2.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN16-4X4
+MST-CQFN20-4X4-7G,RF/MMIC Open-Cavity Ceramic CQFN Package,4.00 x 4.00 mm,20,-,-,2.00 x 2.00 mm,HTCC Alumina (Al2O3) Ceramic (DC-7 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN20-4X4-7G
+MST-CQFN24-4X4-8G,RF/MMIC Open-Cavity Ceramic CQFN Package,4.00 x 4.00 mm,24,-,-,2.00 x 2.00 mm,HTCC Alumina (Al2O3) Ceramic (DC-8 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN24-4X4-8G
+MST-CQFN26-7X7-30G,RF/MMIC Open-Cavity Ceramic CQFN Package,7.00 x 7.00 mm,26,-,-,4.70 x 4.70 mm,HTCC Alumina (Al2O3) Ceramic (DC-30 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN26-7X7-30G
+MST-CQFN26-9P3X9P3-12G,RF/MMIC Open-Cavity Ceramic CQFN Package,9.30 x 9.30 mm,26,-,-,7.00 x 7.00 mm,HTCC Alumina (Al2O3) Ceramic (DC-12 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN26-9P3X9P3-12G
+MST-CQFN28-6X6-8G,RF/MMIC Open-Cavity Ceramic CQFN Package,6.00 x 6.00 mm,28,-,-,4.00 x 4.00 mm,HTCC Alumina (Al2O3) Ceramic (DC-8 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN28-6X6-8G
+MST-CQFN28-7X7-8G,RF/MMIC Open-Cavity Ceramic CQFN Package,7.00 x 7.00 mm,28,-,-,5.00 x 5.00 mm,HTCC Alumina (Al2O3) Ceramic (DC-8 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN28-7X7-8G
+MST-CQFN30-7X7-8G,RF/MMIC Open-Cavity Ceramic CQFN Package,7.20 x 7.20 mm,30,-,-,5.10 x 5.10 mm,HTCC Alumina (Al2O3) Ceramic (DC-8 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN30-7X7-8G
+MST-CQFN32-5X5-5G,RF/MMIC Open-Cavity Ceramic CQFN Package,5.00 x 5.00 mm,32,-,-,3.30 x 3.30 mm,HTCC Alumina (Al2O3) Ceramic (DC-5 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN32-5X5-5G
+MST-CQFN32-9X9-5G,RF/MMIC Open-Cavity Ceramic CQFN Package,9.00 x 9.00 mm,32,-,-,7.00 x 7.00 mm,HTCC Alumina (Al2O3) Ceramic (DC-5 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN32-9X9-5G
+MST-CQFN36-10P5X10P5-6G,RF/MMIC Open-Cavity Ceramic CQFN Package,10.50 x 10.50 mm,36,-,-,7.10 x 7.10 mm,HTCC Alumina (Al2O3) Ceramic (DC-6 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN36-10P5X10P5-6G
+MST-CQFN36-6P5X6P5-7G,RF/MMIC Open-Cavity Ceramic CQFN Package,6.50 x 6.50 mm,36,-,-,5.30 x 5.30 mm,HTCC Alumina (Al2O3) Ceramic (DC-7 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN36-6P5X6P5-7G
+MST-CQFN40-6X6-8G,RF/MMIC Open-Cavity Ceramic CQFN Package,6.00 x 6.00 mm,40,-,-,4.20 x 4.20 mm,HTCC Alumina (Al2O3) Ceramic (DC-8 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN40-6X6-8G
+MST-CQFN44-7X7-8G,RF/MMIC Open-Cavity Ceramic CQFN Package,7.00 x 7.00 mm,44,-,-,5.20 x 5.20 mm,HTCC Alumina (Al2O3) Ceramic (DC-8 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN44-7X7-8G
+MST-CQFN48-7P7X7P7,RF/MMIC Open-Cavity Ceramic CQFN Package,7.70 x 7.70 mm,48,0.5 mm,-,4.80 x 4.80 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN48-7P7X7P7
+MST-CQFN48-9P5X9P5-5G,RF/MMIC Open-Cavity Ceramic CQFN Package,9.53 x 9.53 mm,48,-,-,5.00 x 5.00 mm,HTCC Alumina (Al2O3) Ceramic (DC-5 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN48-9P5X9P5-5G
+MST-CQFN64-9X9-6G,RF/MMIC Open-Cavity Ceramic CQFN Package,9.00 x 9.00 mm,64,-,-,7.00 x 7.00 mm,HTCC Alumina (Al2O3) Ceramic (DC-6 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN64-9X9-6G
+MST-CQFN80-11X11-5G,RF/MMIC Open-Cavity Ceramic CQFN Package,11.00 x 11.00 mm,80,-,-,9.00 x 9.00 mm,HTCC Alumina (Al2O3) Ceramic (DC-5 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFN80-11X11-5G
+MST-CLCC6-3P5X3P5,Open-Cavity Ceramic CLCC Package,3.55 x 3.45 mm,6,0.95 mm,-,2.12 x 1.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC6-3P5X3P5
+MST-CLCC6-6X3,Open-Cavity Ceramic CLCC Package,6.20 x 2.80 mm,6,0.95 mm,-,2.60 x 1.20 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC6-6X3
+MST-CLCC6-6X4P3,Open-Cavity Ceramic CLCC Package,6.22 x 4.32 mm,6,1.27 mm,-,2.25 x 2.40 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC6-6X4P3
+MST-CLCC6-8P4X7P4,Open-Cavity Ceramic CLCC Package,8.40 x 7.40 mm,6,2.54 mm,-,6.60 x 5.40 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC6-8P4X7P4
+MST-CLCC8-5X4,Open-Cavity Ceramic CLCC Package,4.80 x 4.10 mm,8,0.65 mm,-,3.20 x 1.80 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC8-5X4
+MST-CLCC8-5X4P4,Open-Cavity Ceramic CLCC Package,5.00 x 4.40 mm,8,1.27 mm,-,3.00 x 2.74 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC8-5X4P4
+MST-CLCC8-6X6,Open-Cavity Ceramic CLCC Package,5.85 x 5.85 mm,8,1.27 mm,-,4.30 x 3.50 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC8-6X6
+MST-CLCC8-6X5,Open-Cavity Ceramic CLCC Package,6.00 x 5.00 mm,8,1.27 mm,-,4.60 x 3.60 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC8-6X5
+MST-CLCC8-9X9,Open-Cavity Ceramic CLCC Package,9.00 x 9.00 mm,8,2 mm,-,7.00 x 7.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC8-9X9
+MST-CLCC8-9P7X7P4,Open-Cavity Ceramic CLCC Package,9.70 x 7.40 mm,8,2.54 mm,-,7.70 x 5.40 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC8-9P7X7P4
+MST-CLCC10-5X3,Open-Cavity Ceramic CLCC Package,4.80 x 2.90 mm,10,0.5 mm,-,2.60 x 1.60 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC10-5X3
+MST-CLCC12-8P8X7,Open-Cavity Ceramic CLCC Package,8.75 x 7.20 mm,12,1.27 mm,-,5.60 x 3.40 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC12-8P8X7
+MST-CLCC14-10X7,Open-Cavity Ceramic CLCC Package,10.07 x 7.20 mm,14,1.27 mm,-,5.60 x 3.55 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC14-10X7
+MST-CLCC16-10P4X7,Open-Cavity Ceramic CLCC Package,10.40 x 7.00 mm,16,1.27 mm,-,8.80 x 5.40 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC16-10P4X7
+MST-CLCC16-7P6X7P6,Open-Cavity Ceramic CLCC Package,7.62 x 7.62 mm,16,0.5 mm,-,4.06 x 4.06 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC16-7P6X7P6
+MST-CLCC16-8X8,Open-Cavity Ceramic CLCC Package,7.80 x 7.80 mm,16,0.5 mm,-,4.90 x 4.90 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC16-8X8
+MST-CLCC20-7X7,Open-Cavity Ceramic CLCC Package,7.00 x 7.00 mm,20,1.27 mm,-,4.00 x 4.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC20-7X7
+MST-CLCC20-7P4X6P4,Open-Cavity Ceramic CLCC Package,7.40 x 6.40 mm,20,0.65 mm,-,3.10 x 2.60 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC20-7P4X6P4
+MST-CLCC20-9X9,Open-Cavity Ceramic CLCC Package,8.90 x 8.90 mm,20,1.27 mm,-,5.80 x 5.80 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC20-9X9
+MST-CLCC20-9X9-V2,Open-Cavity Ceramic CLCC Package,9.00 x 9.00 mm,20,1.27 mm,-,4.60 x 4.60 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC20-9X9-V2
+MST-CLCC24-10X10,Open-Cavity Ceramic CLCC Package,10.16 x 10.16 mm,24,1.27 mm,-,5.20 x 5.20 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC24-10X10
+MST-CLCC28-11P4X11P4,Open-Cavity Ceramic CLCC Package,11.43 x 11.43 mm,28,1.27 mm,-,7.37 x 7.37 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC28-11P4X11P4
+MST-CLCC32-10P7X10P7,Open-Cavity Ceramic CLCC Package,10.67 x 10.67 mm,32,1.02 mm,-,6.73 x 6.73 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC32-10P7X10P7
+MST-CLCC32-7X7,Open-Cavity Ceramic CLCC Package,7.00 x 7.00 mm,32,0.5 mm,-,5.00 x 5.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC32-7X7
+MST-CLCC32-8X8,Open-Cavity Ceramic CLCC Package,8.00 x 8.00 mm,32,0.8 mm,-,5.30 x 5.30 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC32-8X8
+MST-CLCC36-9P5X9,Open-Cavity Ceramic CLCC Package,9.50 x 8.90 mm,36,0.64 mm,-,6.50 x 4.90 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC36-9P5X9
+MST-CLCC48-11X11,Open-Cavity Ceramic CLCC Package,10.85 x 10.85 mm,48,0.8 mm,-,7.50 x 7.50 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC48-11X11
+MST-CLCC52-11X11,Open-Cavity Ceramic CLCC Package,11.20 x 11.20 mm,52,0.7 mm,-,6.50 x 6.50 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC52-11X11
+MST-CLCC64-12P7X12P7,Open-Cavity Ceramic CLCC Package,12.70 x 12.70 mm,64,1.02 mm,-,7.62 x 7.62 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC64-12P7X12P7
+MST-CLCC64-18X18,Open-Cavity Ceramic CLCC Package,18.00 x 18.00 mm,64,1 mm,1.00 mm,13.40 x 13.40 mm,92% Black Alumina (Al2O3) HTCC Ceramic (Low-Reflectance Image Sensor / MEMS Grade),-,-,https://mstchip.com/store/empty-ic-packages/MST-CLCC64-18X18
+MST-CSOP4-5X3,Open-Cavity Ceramic CSOP Package,5.00 x 3.20 mm,4,1.27 mm,-,3.40 x 1.60 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP4-5X3
+MST-CSOP8-10P3X8P4,Open-Cavity Ceramic CSOP Package,10.30 x 8.40 mm,8,1.27 mm,-,7.00 x 6.50 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP8-10P3X8P4
+CSOP-08B,Empty HTCC CSOP ceramic package,11.00 x 11.00 mm,8,-,-,3.00 x 2.74 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSOP-08B
+CSOP-08U,Empty HTCC CSOP ceramic package,11.00 x 11.00 mm,8,-,-,3.00 x 2.74 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSOP-08U
+MST-CSOP8-11P5X9P3,Open-Cavity Ceramic CSOP Package,11.50 x 9.30 mm,8,1.25 mm,-,5.70 x 3.70 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP8-11P5X9P3
+MST-CSOP8-5X4P4,Open-Cavity Ceramic CSOP Package,5.00 x 4.40 mm,8,1.27 mm,-,3.00 x 2.74 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP8-5X4P4
+MST-CSOP8-5X5,Open-Cavity Ceramic CSOP Package,5.16 x 5.16 mm,8,1.27 mm,-,3.76 x 3.76 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP8-5X5
+MST-CSOP8-5P4X5,Open-Cavity Ceramic CSOP Package,5.40 x 4.90 mm,8,1.27 mm,-,3.80 x 3.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP8-5P4X5
+MST-CSOP8-5P4X5P4,Open-Cavity Ceramic CSOP Package,5.40 x 5.40 mm,8,1.28 mm,-,3.70 x 3.70 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP8-5P4X5P4
+MST-CSOP8-5P7X5P7,Open-Cavity Ceramic CSOP Package,5.70 x 5.70 mm,8,1.27 mm,-,3.10 x 1.75 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP8-5P7X5P7
+MST-CSOP8-6X6,Open-Cavity Ceramic CSOP Package,6.00 x 6.00 mm,8,1.27 mm,-,3.90 x 3.50 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP8-6X6
+MST-CSOP8-6P3X6,Open-Cavity Ceramic CSOP Package,6.30 x 5.85 mm,8,1.27 mm,-,4.90 x 4.45 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP8-6P3X6
+MST-CSOP8-6P5X6P5,Open-Cavity Ceramic CSOP Package,6.50 x 6.50 mm,8,1 mm,-,2.80 x 2.60 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP8-6P5X6P5
+MST-CSOP8-8X6P5,Open-Cavity Ceramic CSOP Package,7.80 x 6.50 mm,8,1.27 mm,-,4.50 x 4.50 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP8-8X6P5
+CSOP-10L,Empty HTCC CSOP ceramic package,12.50 x 12.25 mm,10,-,-,5.75 x 4.25 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSOP-10L
+MST-CSOP10-6P3X6P3,Open-Cavity Ceramic CSOP Package,6.35 x 6.35 mm,10,1.27 mm,-,4.75 x 3.15 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP10-6P3X6P3
+MST-CSOP10-6P5X6,Open-Cavity Ceramic CSOP Package,6.50 x 6.00 mm,10,1.3 mm,-,5.30 x 4.80 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP10-6P5X6
+MST-CSOP10-7P6X6P3,Open-Cavity Ceramic CSOP Package,7.62 x 6.35 mm,10,1.27 mm,-,5.62 x 3.15 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP10-7P6X6P3
+CSOP-14,Empty HTCC CSOP ceramic package,16.80 x 15.50 mm,14,-,-,4.50 x 2.40 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSOP-14
+MST-CSOP14-20X11P4,Open-Cavity Ceramic CSOP Package,19.90 x 11.40 mm,14,2.54 mm,-,16.20 x 7.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP14-20X11P4
+MST-CSOP14-8P7X4P4,Open-Cavity Ceramic CSOP Package,8.65 x 4.40 mm,14,1.27 mm,-,3.60 x 2.98 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP14-8P7X4P4
+MST-CSOP14-9X6,Open-Cavity Ceramic CSOP Package,9.00 x 6.00 mm,14,1.27 mm,-,4.50 x 2.40 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP14-9X6
+MST-CSOP16-10P3X7P5,Open-Cavity Ceramic CSOP Package,10.30 x 7.50 mm,16,1.27 mm,-,4.90 x 4.20 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP16-10P3X7P5
+MST-CSOP16-10P5X5P4,Open-Cavity Ceramic CSOP Package,10.50 x 5.40 mm,16,1.27 mm,-,1.60 x 2.20 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP16-10P5X5P4
+MST-CSOP16-10P5X6P3,Open-Cavity Ceramic CSOP Package,10.50 x 6.30 mm,16,1.27 mm,-,9.10 x 4.90 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP16-10P5X6P3
+MST-CSOP16-10P5X7P5,Open-Cavity Ceramic CSOP Package,10.50 x 7.50 mm,16,1.27 mm,-,5.00 x 3.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP16-10P5X7P5
+MST-CSOP16-11P5X9P3,Open-Cavity Ceramic CSOP Package,11.50 x 9.30 mm,16,1 mm,-,6.00 x 5.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP16-11P5X9P3
+MST-CSOP16-11P7X7P5,Open-Cavity Ceramic CSOP Package,11.70 x 7.50 mm,16,0.9 mm,-,5.00 x 3.20 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP16-11P7X7P5
+MST-CSOP16-12P8X9P4,Open-Cavity Ceramic CSOP Package,12.75 x 9.40 mm,16,1.27 mm,-,10.55 x 5.80 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP16-12P8X9P4
+MST-CSOP16-5X4,Open-Cavity Ceramic CSOP Package,4.90 x 3.90 mm,16,0.64 mm,-,3.60 x 2.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP16-5X4
+MST-CSOP16-6X5P5,Open-Cavity Ceramic CSOP Package,5.80 x 5.50 mm,16,0.65 mm,-,3.10 x 3.10 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP16-6X5P5
+MST-CSOP16-8X7P4,Open-Cavity Ceramic CSOP Package,7.80 x 7.40 mm,16,1 mm,-,4.20 x 4.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP16-8X7P4
+MST-CSOP16-8X7P5,Open-Cavity Ceramic CSOP Package,8.05 x 7.50 mm,16,1 mm,-,3.50 x 3.10 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP16-8X7P5
+MST-CSOP16-9X6,Open-Cavity Ceramic CSOP Package,9.00 x 6.00 mm,16,1.27 mm,-,4.50 x 2.40 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP16-9X6
+MST-CSOP16-10X4,Open-Cavity Ceramic CSOP Package,9.90 x 3.90 mm,16,1.27 mm,-,5.30 x 1.50 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP16-10X4
+MST-CSOP18-11X8,Open-Cavity Ceramic CSOP Package,11.18 x 7.87 mm,18,1.27 mm,-,6.60 x 4.57 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP18-11X8
+MST-CSOP20-12P7X7P5,Open-Cavity Ceramic CSOP Package,12.70 x 7.50 mm,20,1.27 mm,-,6.00 x 4.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP20-12P7X7P5
+MST-CSOP20-13X12,Open-Cavity Ceramic CSOP Package,12.90 x 11.90 mm,20,1.25 mm,-,8.35 x 5.55 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP20-13X12
+MST-CSOP20-7X5P3,Open-Cavity Ceramic CSOP Package,7.00 x 5.30 mm,20,0.64 mm,-,3.10 x 2.80 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP20-7X5P3
+MST-CSOP22-29X18,Open-Cavity Ceramic CSOP Package,29.00 x 18.00 mm,22,2.54 mm,-,25.00 x 14.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP22-29X18
+MST-CSOP24-15P4X9P5,Open-Cavity Ceramic CSOP Package,15.40 x 9.50 mm,24,1.27 mm,-,6.90 x 4.30 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP24-15P4X9P5
+CSOP-24B,Empty HTCC CSOP ceramic package,21.00 x 17.60 mm,24,-,-,6.90 x 4.30 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSOP-24B
+MST-CSOP24-8P6X6,Open-Cavity Ceramic CSOP Package,8.60 x 6.20 mm,24,0.65 mm,-,6.90 x 2.90 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP24-8P6X6
+MST-CSOP28-18X7P6,Open-Cavity Ceramic CSOP Package,18.10 x 7.60 mm,28,1.27 mm,-,3.20 x 4.40 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP28-18X7P6
+MST-CSOP28-18X12P6,Open-Cavity Ceramic CSOP Package,18.15 x 12.60 mm,28,1.25 mm,-,5.30 x 5.30 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP28-18X12P6
+MST-CSOP36-31X15,Open-Cavity Ceramic CSOP Package,31.00 x 14.80 mm,36,1.27 mm,-,28.60 x 12.40 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP36-31X15
+MST-CSOP36-38X22,Open-Cavity Ceramic CSOP Package,38.40 x 21.80 mm,36,1.27 mm,1.50 mm,28.60 x 12.40 mm,Black Alumina (Al2O3) HTCC Ceramic; MoCu30 Heat Sink Base; 4J29 Seal Ring; 4J42 Leads,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP36-38X22
+MST-CSOP38-10X5,Open-Cavity Ceramic CSOP Package,9.80 x 4.80 mm,38,0.5 mm,-,7.80 x 2.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP38-10X5
+MST-CSOP42-26P4X16P5,Open-Cavity Ceramic CSOP Package,26.35 x 16.50 mm,42,1.25 mm,-,6.60 x 6.60 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP42-26P4X16P5
+MST-CSOP44-18P4X10,Open-Cavity Ceramic CSOP Package,18.40 x 10.16 mm,44,0.8 mm,-,9.80 x 6.74 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP44-18P4X10
+MST-CSOP48-15P8X9P7,Open-Cavity Ceramic CSOP Package,15.75 x 9.65 mm,48,0.65 mm,-,6.73 x 3.56 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP48-15P8X9P7
+MST-CSOP48-16X7P5,Open-Cavity Ceramic CSOP Package,15.90 x 7.50 mm,48,0.64 mm,-,11.20 x 5.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP48-16X7P5
+MST-CSOP48-18P4X13,Open-Cavity Ceramic CSOP Package,18.40 x 13.00 mm,48,0.5 mm,-,5.60 x 5.60 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP48-18P4X13
+MST-CSOP56-14P4X6,Open-Cavity Ceramic CSOP Package,14.40 x 6.20 mm,56,0.5 mm,-,4.50 x 3.20 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP56-14P4X6
+MST-CSOP64-44X18,Open-Cavity Ceramic CSOP Package,43.80 x 17.80 mm,64,1.27 mm,-,40.80 x 13.70 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSOP64-44X18
+MST-CQFP24-10X10,Open-Cavity Ceramic CQFP Package,10.16 x 10.16 mm,24,1.27 mm,-,5.20 x 5.20 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP24-10X10
+MST-CQFP24-7X7,Open-Cavity Ceramic CQFP Package,6.80 x 6.80 mm,24,0.65 mm,-,3.30 x 3.30 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP24-7X7
+MST-CQFP26-19P5X17P5,Open-Cavity Ceramic CQFP Package,19.50 x 17.50 mm,26,2.54 mm,-,15.10 x 13.40 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP26-19P5X17P5
+MST-CQFP28-12X12,Open-Cavity Ceramic CQFP Package,12.00 x 12.00 mm,28,1.27 mm,-,7.60 x 7.60 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP28-12X12
+MST-CQFP28-7X7,Open-Cavity Ceramic CQFP Package,7.00 x 7.00 mm,28,0.8 mm,-,4.50 x 4.50 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP28-7X7
+MST-CQFP32-9X9,Open-Cavity Ceramic CQFP Package,8.90 x 8.90 mm,32,0.8 mm,-,5.60 x 5.60 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP32-9X9
+MST-CQFP40-10X10,Open-Cavity Ceramic CQFP Package,10.00 x 10.00 mm,40,0.8 mm,-,8.50 x 8.50 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP40-10X10
+MST-CQFP40-14P6X14P6,Open-Cavity Ceramic CQFP Package,14.60 x 14.60 mm,40,1.27 mm,-,4.80 x 4.80 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP40-14P6X14P6
+MST-CQFP44-10X10,Open-Cavity Ceramic CQFP Package,10.00 x 10.00 mm,44,0.8 mm,-,6.10 x 6.10 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP44-10X10
+MST-CQFP48-14X14,Open-Cavity Ceramic CQFP Package,14.22 x 14.22 mm,48,1 mm,-,6.00 x 6.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP48-14X14
+MST-CQFP48-7X7,Open-Cavity Ceramic CQFP Package,7.00 x 7.00 mm,48,0.5 mm,-,4.50 x 4.50 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP48-7X7
+MST-CQFP48-8X8,Open-Cavity Ceramic CQFP Package,8.00 x 8.00 mm,48,0.5 mm,-,4.70 x 4.70 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP48-8X8
+MST-CQFP64-11X11,Open-Cavity Ceramic CQFP Package,11.20 x 11.20 mm,64,0.5 mm,-,7.80 x 7.80 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP64-11X11
+MST-CQFP64-14P6X14P6,Open-Cavity Ceramic CQFP Package,14.60 x 14.60 mm,64,0.8 mm,-,5.70 x 5.70 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP64-14P6X14P6
+MST-CQFP64-18P5X18P5,Open-Cavity Ceramic CQFP Package,18.46 x 18.46 mm,64,1 mm,-,9.30 x 9.30 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP64-18P5X18P5
+MST-CQFP68-22P4X22P4,Open-Cavity Ceramic CQFP Package,22.35 x 22.35 mm,68,1.27 mm,-,20.00 x 20.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP68-22P4X22P4
+MST-CQFP100-14X14,Open-Cavity Ceramic CQFP Package,14.00 x 14.00 mm,100,0.5 mm,-,7.80 x 7.80 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP100-14X14
+MST-CQFP100-18P5X18P5,Open-Cavity Ceramic CQFP Package,18.50 x 18.50 mm,100,0.5 mm,-,7.65 x 7.65 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP100-18P5X18P5
+MST-CQFP128-39P7X26,Open-Cavity Ceramic CQFP Package,39.70 x 25.90 mm,128,0.8 mm,-,30.80 x 17.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP128-39P7X26
+MST-CQFP132-25X25,Open-Cavity Ceramic CQFP Package,25.00 x 25.00 mm,132,0.65 mm,-,20.00 x 20.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP132-25X25
+MST-CQFP140-20X20,Open-Cavity Ceramic CQFP Package,20.00 x 20.00 mm,140,0.5 mm,-,15.00 x 15.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP140-20X20
+CQFP144-01,Empty IC cavity package,19.00 x 19.00 mm,144,0.5 mm,1.5 mm,12.00 x 12.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CQFP144-01
+MST-CQFP144-20X20,Open-Cavity Ceramic CQFP Package,20.00 x 20.00 mm,144,0.5 mm,-,7.60 x 7.60 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP144-20X20
+MST-CQFP144-26P7X26P7,Open-Cavity Ceramic CQFP Package,26.67 x 26.67 mm,144,0.64 mm,-,9.53 x 9.53 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP144-26P7X26P7
+MST-CQFP176-24X24,Open-Cavity Ceramic CQFP Package,24.00 x 24.00 mm,176,0.5 mm,-,10.50 x 10.50 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP176-24X24
+MST-CQFP180-33X33,Open-Cavity Ceramic CQFP Package,33.20 x 33.20 mm,180,0.65 mm,-,27.00 x 27.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP180-33X33
+MST-CQFP240-32X32,Open-Cavity Ceramic CQFP Package,32.00 x 32.00 mm,240,0.5 mm,-,9.15 x 9.15 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CQFP240-32X32
+MST-CDIP8-10X8-V2,Open-Cavity Ceramic CDIP Package,10.08 x 7.87 mm,8,2.54 mm,-,5.59 x 4.42 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CDIP8-10X8-V2
+MST-CDIP8-13X7P4,Open-Cavity Ceramic CDIP Package,13.20 x 7.40 mm,8,2.54 mm,-,9.10 x 3.90 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CDIP8-13X7P4
+MST-CDIP8-20X12P4,Open-Cavity Ceramic CDIP Package,19.90 x 12.40 mm,8,2.54 mm,-,16.20 x 7.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CDIP8-20X12P4
+MST-CDIP8-9P7X7P4,Open-Cavity Ceramic CDIP Package,9.70 x 7.40 mm,8,2.54 mm,-,7.70 x 5.40 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CDIP8-9P7X7P4
+MST-CDIP8-10X8,Open-Cavity Ceramic CDIP Package,9.76 x 7.87 mm,8,2.54 mm,-,7.50 x 5.50 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CDIP8-10X8
+MST-CDIP14-19X7P4,Open-Cavity Ceramic CDIP Package,19.00 x 7.40 mm,14,2.5 mm,-,5.60 x 3.40 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CDIP14-19X7P4
+MST-CDIP14-20X11P4,Open-Cavity Ceramic CDIP Package,19.90 x 11.40 mm,14,2.54 mm,-,16.20 x 7.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CDIP14-20X11P4
+MST-CDIP16-20X12P4,Open-Cavity Ceramic CDIP Package,19.90 x 12.40 mm,16,2.54 mm,-,16.20 x 7.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CDIP16-20X12P4
+MST-CDIP16-20P3X7P4,Open-Cavity Ceramic CDIP Package,20.32 x 7.37 mm,16,2.54 mm,-,13.81 x 4.50 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CDIP16-20P3X7P4
+MST-CDIP16-20P3X7P5,Open-Cavity Ceramic CDIP Package,20.32 x 7.50 mm,16,2.54 mm,-,8.90 x 4.39 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CDIP16-20P3X7P5
+MST-CDIP16-21P6X15P5,Open-Cavity Ceramic CDIP Package,21.59 x 15.49 mm,16,2.54 mm,-,16.51 x 11.18 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CDIP16-21P6X15P5
+MST-CDIP18-24X15,Open-Cavity Ceramic CDIP Package,24.00 x 14.80 mm,18,2.54 mm,-,19.00 x 10.60 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CDIP18-24X15
+MST-CDIP24-30X15P5,Open-Cavity Ceramic CDIP Package,30.16 x 15.50 mm,24,2.54 mm,-,6.40 x 6.40 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CDIP24-30X15P5
+MST-CDIP24-30P5X15P5,Open-Cavity Ceramic CDIP Package,30.48 x 15.50 mm,24,2.54 mm,-,10.00 x 8.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CDIP24-30P5X15P5
+MST-CDIP28-37X22P7,Open-Cavity Ceramic CDIP Package,36.80 x 22.73 mm,28,2.54 mm,-,34.30 x 18.50 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CDIP28-37X22P7
+MST-CDIP32-44X27P7,Open-Cavity Ceramic CDIP Package,43.84 x 27.69 mm,32,2.54 mm,-,41.02 x 21.84 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CDIP32-44X27P7
+MST-CDIP40-53X27P7,Open-Cavity Ceramic CDIP Package,53.20 x 27.70 mm,40,2.54 mm,-,49.50 x 22.10 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CDIP40-53X27P7
+MST-CDIP48-61X15P6,Open-Cavity Ceramic CDIP Package,60.96 x 15.61 mm,48,2.54 mm,-,6.35 x 6.35 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CDIP48-61X15P6
+MST-CPGA16-18X18,Open-Cavity Ceramic CPGA Package,18.00 x 18.00 mm,16,2.54 mm,-,14.20 x 14.20 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CPGA16-18X18
+MST-CPGA17-18X18,Open-Cavity Ceramic CPGA Package,18.00 x 18.00 mm,17,2.54 mm,-,14.25 x 14.25 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CPGA17-18X18
+MST-CPGA26-24X24,Open-Cavity Ceramic CPGA Package,24.00 x 24.00 mm,26,2.54 mm,-,15.80 x 15.80 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CPGA26-24X24
+MST-CPGA28-40X19P5,Open-Cavity Ceramic CPGA Package,40.00 x 19.50 mm,28,2.54 mm,-,24.80 x 17.50 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CPGA28-40X19P5
+MST-CPGA32-22X22,Open-Cavity Ceramic CPGA Package,22.00 x 22.00 mm,32,1.27 mm,-,20.40 x 19.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CPGA32-22X22
+MST-CPGA32-23X23,Open-Cavity Ceramic CPGA Package,22.86 x 22.86 mm,32,2.54 mm,-,18.96 x 18.96 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CPGA32-23X23
+MST-CPGA36-24X24,Open-Cavity Ceramic CPGA Package,24.00 x 24.00 mm,36,1.27 mm,1.50 mm,13.70 x 20.20 mm,92% Black Alumina (Al2O3) HTCC Ceramic; 4J42 Seal Ring & Pins,-,-,https://mstchip.com/store/empty-ic-packages/MST-CPGA36-24X24
+MST-CPGA68-29X29,Open-Cavity Ceramic CPGA Package,29.00 x 29.00 mm,68,2.54 mm,-,14.00 x 14.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CPGA68-29X29
+MST-CPGA84-28X28,Open-Cavity Ceramic CPGA Package,27.90 x 27.90 mm,84,2.54 mm,-,10.10 x 10.10 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CPGA84-28X28
+MST-CPGA100-33P3X33P3,Open-Cavity Ceramic CPGA Package,33.30 x 33.30 mm,100,2.54 mm,-,14.50 x 14.50 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CPGA100-33P3X33P3
+MST-CPGA168-45X45,Open-Cavity Ceramic CPGA Package,45.00 x 45.00 mm,168,2.54 mm,-,39.00 x 39.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CPGA168-45X45
+MST-CPGA181-40X40,Open-Cavity Ceramic CPGA Package,40.00 x 40.00 mm,181,2.54 mm,-,12.00 x 12.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CPGA181-40X40
+MST-CPGA360-48X48,Open-Cavity Ceramic CPGA Package,48.00 x 48.00 mm,360,1.27 mm,-,38.00 x 38.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CPGA360-48X48
+MST-CBGA100-14P6X14P6,Open-Cavity Ceramic CBGA Package,14.60 x 14.60 mm,100,1.27 mm,-,9.00 x 9.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CBGA100-14P6X14P6
+MST-CBGA181-40X40,Open-Cavity Ceramic CBGA Package,40.00 x 40.00 mm,181,2.54 mm,-,12.00 x 12.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CBGA181-40X40
+MST-CBGA242-16X11,Open-Cavity Ceramic CBGA Package,16.10 x 11.10 mm,242,0.8 mm,-,14.20 x 9.20 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CBGA242-16X11
+MST-CBGA376-23X23,Open-Cavity Ceramic CBGA Package,23.00 x 23.00 mm,376,1.27 mm,-,7.50 x 7.50 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CBGA376-23X23
+MST-CBGA400-21X21,Open-Cavity Ceramic CBGA Package,21.00 x 21.00 mm,400,1 mm,-,8.00 x 8.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CBGA400-21X21
+MST-CBGA470-21X16,Open-Cavity Ceramic CBGA Package,21.00 x 16.00 mm,470,0.8 mm,-,19.60 x 14.60 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CBGA470-21X16
+MST-CBGA484-29X29,Open-Cavity Ceramic CBGA Package,29.00 x 29.00 mm,484,1.27 mm,-,11.60 x 11.60 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CBGA484-29X29
+MST-CBGA496-31P5X31P5,Open-Cavity Ceramic CBGA Package,31.50 x 31.50 mm,496,1.27 mm,-,13.00 x 13.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CBGA496-31P5X31P5
+MST-CBGA1600-78P6X67P6,Open-Cavity Ceramic CBGA Package,78.60 x 67.60 mm,1600,0.3 mm,-,39.00 x 27.80 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CBGA1600-78P6X67P6
+BGA1313-256BALLS,Empty BGA cavity package,13.00 x 13.00 mm,256,0.7 mm,3 mm,8.00 x 8.00 mm,Open-Cavity BGA Substrate,-,-,https://mstchip.com/store/empty-ic-packages/BGA1313-256BALLS
+BGA2020-512BALLS,Empty BGA cavity package,20.00 x 20.00 mm,512,0.7 mm,3 mm,16.00 x 16.00 mm,Open-Cavity BGA Substrate,-,-,https://mstchip.com/store/empty-ic-packages/BGA2020-512BALLS
+MST-CFP8-5X4,Open-Cavity Ceramic Flat Package (CFP),5.00 x 4.00 mm,8,1.27 mm,-,2.40 x 1.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CFP8-5X4
+MST-CFP10-7P3X6P3,Open-Cavity Ceramic Flat Package (CFP),7.30 x 6.30 mm,10,1.27 mm,-,4.70 x 3.30 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CFP10-7P3X6P3
+MST-CFP14-10P5X10P5,Open-Cavity Ceramic Flat Package (CFP),10.50 x 10.50 mm,14,1.27 mm,-,5.60 x 3.80 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CFP14-10P5X10P5
+MST-CFP16-10P4X7P5,Open-Cavity Ceramic Flat Package (CFP),10.45 x 7.45 mm,16,1.27 mm,-,7.20 x 4.33 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CFP16-10P4X7P5
+MST-CFP16-11X9P6,Open-Cavity Ceramic Flat Package (CFP),11.01 x 9.63 mm,16,1.27 mm,-,6.80 x 5.20 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CFP16-11X9P6
+MST-CFP16-12X9P4,Open-Cavity Ceramic Flat Package (CFP),11.90 x 9.40 mm,16,1.25 mm,-,3.70 x 3.70 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CFP16-12X9P4
+MST-CFP20-13X12,Open-Cavity Ceramic Flat Package (CFP),12.80 x 11.87 mm,20,1.25 mm,-,7.38 x 5.19 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CFP20-13X12
+MST-CFP28-18X10P7,Open-Cavity Ceramic Flat Package (CFP),17.90 x 10.65 mm,28,1.27 mm,-,7.20 x 4.33 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CFP28-18X10P7
+MST-CFP64-28X11,Open-Cavity Ceramic Flat Package (CFP),28.00 x 10.95 mm,64,0.8 mm,-,26.00 x 8.95 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CFP64-28X11
+MST-MCMBGA-10X10-4G,RF/Microwave Open-Cavity Ceramic MCM-BGA Package,10.00 x 10.00 mm,-,0.8/1.0 mm,-,7.60 x 7.60 mm,HTCC Alumina (Al2O3) Ceramic (0-4 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-MCMBGA-10X10-4G
+MST-MCMBGA-10X10-4G-V2,RF/Microwave Open-Cavity Ceramic MCM-BGA Package,10.10 x 10.10 mm,-,0.8/1.0 mm,-,7.60 x 7.60 mm,HTCC Alumina (Al2O3) Ceramic (0-4 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-MCMBGA-10X10-4G-V2
+MST-MCMBGA-14X8P5-22G,RF/Microwave Open-Cavity Ceramic MCM-BGA Package,14.20 x 8.50 mm,-,0.8 mm,-,12.60 x 6.90 mm,HTCC Alumina (Al2O3) Ceramic (0-22 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-MCMBGA-14X8P5-22G
+MST-MCMBGA-15X9P8-20G,RF/Microwave Open-Cavity Ceramic MCM-BGA Package,15.00 x 9.75 mm,-,0.75 mm,-,13.10 x 7.85 mm,HTCC Alumina (Al2O3) Ceramic (0-20 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-MCMBGA-15X9P8-20G
+MST-MCMBGA-16X11-40G,RF/Microwave Open-Cavity Ceramic MCM-BGA Package,16.10 x 11.10 mm,-,0.8 mm,-,14.20 x 9.20 mm,HTCC Alumina (Al2O3) Ceramic (0-40 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-MCMBGA-16X11-40G
+MST-MCMBGA-21X16-20G,RF/Microwave Open-Cavity Ceramic MCM-BGA Package,21.00 x 16.00 mm,-,0.8 mm,-,19.10 x 14.10 mm,HTCC Alumina (Al2O3) Ceramic (0-20 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-MCMBGA-21X16-20G
+MST-MCMBGA-22P5X15-20G,RF/Microwave Open-Cavity Ceramic MCM-BGA Package,22.50 x 15.00 mm,-,0.75 mm,-,20.60 x 13.10 mm,HTCC Alumina (Al2O3) Ceramic (0-20 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-MCMBGA-22P5X15-20G
+MST-MCMBGA-25P6X21-20G,RF/Microwave Open-Cavity Ceramic MCM-BGA Package,25.60 x 20.80 mm,-,0.8 mm,-,23.70 x 18.90 mm,HTCC Alumina (Al2O3) Ceramic (0-20 GHz),-,-,https://mstchip.com/store/empty-ic-packages/MST-MCMBGA-25P6X21-20G
+CSMD-3-0.5,Empty HTCC CSMD ceramic package,10.20 x 7.50 mm,-,-,-,5.40 x 4.05 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSMD-3-0.5
+CSMD-3-1.0,Empty HTCC CSMD ceramic package,15.88 x 11.43 mm,-,-,-,8.40 x 8.20 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSMD-3-1.0
+CSMD-2-0.1,Empty HTCC CSMD ceramic package,6.00 x 3.50 mm,-,-,-,2.40 x 2.40 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSMD-2-0.1
+CSMD-2-0.2,Empty HTCC CSMD ceramic package,7.95 x 5.50 mm,-,-,-,3.20 x 3.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSMD-2-0.2
+CSMD-2-0.3,Empty HTCC CSMD ceramic package,8.00 x 6.00 mm,-,-,-,4.50 x 4.50 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/CSMD-2-0.3
+MST-CSNS20-10P6X10P6,Open-Cavity Ceramic Sensor & MEMS CLCC Package,10.60 x 10.60 mm,20,1.27 mm,-,7.50 x 7.50 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSNS20-10P6X10P6
+MST-CSNS20-7X7,Open-Cavity Ceramic Sensor & MEMS CLCC Package,7.00 x 7.00 mm,20,1.27 mm,-,4.00 x 4.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSNS20-7X7
+MST-CSNS28-13X7P6,Open-Cavity Ceramic Sensor & MEMS CLCC Package,12.80 x 7.60 mm,28,0.8 mm,-,9.50 x 4.00 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSNS28-13X7P6
+MST-CSNS28-9X9,Open-Cavity Ceramic Sensor & MEMS CLCC Package,9.20 x 9.20 mm,28,1.02 mm,-,6.30 x 6.30 mm,HTCC Alumina (Al2O3) Ceramic,-,-,https://mstchip.com/store/empty-ic-packages/MST-CSNS28-9X9
+MST-OPT42-25X24,Hermetic Optical MEMS Butterfly Metal-Ceramic Package,25.00 x 23.50 mm,42,1 mm,3.50 mm,23.00 x 21.50 mm,WCu15 High-Thermal Base; Kovar (4J29) Frame; 4J42 Leads; Al2O3 Ceramic Feedthroughs,MST-OPTLID-25X24,-,https://mstchip.com/store/empty-ic-packages/MST-OPT42-25X24

@@ -8,12 +8,13 @@ lid,PCLID0808,PCLID0808,B-stage adhesive ceramic flat lid,7.90 x 7.90 mm,Black a
 lid,PCLID0909,PCLID0909,B-stage adhesive ceramic flat lid,8.90 x 8.90 mm,Black alumina (Al2O3) ceramic,https://mstchip.com/store/ic-package-lids/PCLID0909
 lid,PCLID1010,PCLID1010,B-stage adhesive ceramic flat lid,9.90 x 9.90 mm,Black alumina (Al2O3) ceramic,https://mstchip.com/store/ic-package-lids/PCLID1010
 lid,PCLID1212,PCLID1212,B-stage adhesive ceramic flat lid,11.85 x 11.85 mm,Black alumina (Al2O3) ceramic,https://mstchip.com/store/ic-package-lids/PCLID1212
-lid,QFN77LIDKAU,QFN77LIDKAU,Kovar flat lid with Au80Sn20 solder,6.90 x 6.90 mm,-,https://mstchip.com/store/ic-package-lids/QFN77LIDKAU
-socket,SKT-QFN16-3X3,SKT-QFN16-3X3,Unbranded QFN16 test socket (standard / custom RFQ),Body 3 × 3 mm,0.5 mm pitch; lidded clamshell; BeCu contacts Au over Ni,https://mstchip.com/store/ic-test-sockets/SKT-QFN16-3X3
-socket,SKT-QFN24-4X4,SKT-QFN24-4X4,Unbranded QFN24 test socket (standard / custom RFQ),Body 4 × 4 mm,0.5 mm pitch; lidded clamshell; BeCu contacts Au over Ni,https://mstchip.com/store/ic-test-sockets/SKT-QFN24-4X4
-socket,SKT-QFN32-5X5,SKT-QFN32-5X5,Unbranded QFN32 test socket (standard / custom RFQ),Body 5 × 5 mm,0.5 mm pitch; lidded clamshell; BeCu contacts Au over Ni,https://mstchip.com/store/ic-test-sockets/SKT-QFN32-5X5
-socket,SKT-QFN48-6X6,SKT-QFN48-6X6,Unbranded QFN48 test socket (standard / custom RFQ),Body 6 × 6 mm,0.4 mm pitch; lidded clamshell; BeCu contacts Au over Ni,https://mstchip.com/store/ic-test-sockets/SKT-QFN48-6X6
-socket,SKT-QFN48-7X7,SKT-QFN48-7X7,Unbranded QFN48 test socket (standard / custom RFQ),Body 7 × 7 mm,0.5 mm pitch; lidded clamshell; BeCu contacts Au over Ni,https://mstchip.com/store/ic-test-sockets/SKT-QFN48-7X7
-socket,SKT-QFN64-9X9,SKT-QFN64-9X9,Unbranded QFN64 test socket (standard / custom RFQ),Body 9 × 9 mm,0.5 mm pitch; lidded clamshell; BeCu contacts Au over Ni,https://mstchip.com/store/ic-test-sockets/SKT-QFN64-9X9
-socket,SKT-QFP64-BURN,SKT-QFP64-BURN,Unbranded QFP64 test socket (standard / custom RFQ),Body 10 × 10 mm,0.5 mm pitch; open-top pinch type,https://mstchip.com/store/ic-test-sockets/SKT-QFP64-BURN
+lid,QFN77LIDKAU,QFN77LIDKAU,Kovar flat lid with Au80Sn20 solder,6.90 x 6.90 mm,"Kovar (Fe-Ni-Co), Ni/Au plated, Au80Sn20 eutectic solder preform",https://mstchip.com/store/ic-package-lids/QFN77LIDKAU
+lid,MST-OPTLID-25X24,MST-OPTLID-25X24,Hermetic Sapphire Optical Window Lid (Kovar 4J29 + Au80Sn20),25.00 x 23.50 mm,"Kovar (4J29) frame + 1.00 mm Sapphire optical window (15.60 x 14.50 mm clear aperture, Au80Sn20 brazed)",https://mstchip.com/store/ic-package-lids/MST-OPTLID-25X24
+socket,SKT-QFN16-3X3,SKT-QFN16-3X3,Unbranded QFN16 test socket (standard / custom RFQ),Body 3 x 3 mm,0.5 mm pitch; lidded clamshell; BeCu contacts Au over Ni,https://mstchip.com/store/ic-test-sockets/SKT-QFN16-3X3
+socket,SKT-QFN24-4X4,SKT-QFN24-4X4,Unbranded QFN24 test socket (standard / custom RFQ),Body 4 x 4 mm,0.5 mm pitch; lidded clamshell; BeCu contacts Au over Ni,https://mstchip.com/store/ic-test-sockets/SKT-QFN24-4X4
+socket,SKT-QFN32-5X5,SKT-QFN32-5X5,Unbranded QFN32 test socket (standard / custom RFQ),Body 5 x 5 mm,0.5 mm pitch; lidded clamshell; BeCu contacts Au over Ni,https://mstchip.com/store/ic-test-sockets/SKT-QFN32-5X5
+socket,SKT-QFN48-6X6,SKT-QFN48-6X6,Unbranded QFN48 test socket (standard / custom RFQ),Body 6 x 6 mm,0.4 mm pitch; lidded clamshell; BeCu contacts Au over Ni,https://mstchip.com/store/ic-test-sockets/SKT-QFN48-6X6
+socket,SKT-QFN48-7X7,SKT-QFN48-7X7,Unbranded QFN48 test socket (standard / custom RFQ),Body 7 x 7 mm,0.5 mm pitch; lidded clamshell; BeCu contacts Au over Ni,https://mstchip.com/store/ic-test-sockets/SKT-QFN48-7X7
+socket,SKT-QFN64-9X9,SKT-QFN64-9X9,Unbranded QFN64 test socket (standard / custom RFQ),Body 9 x 9 mm,0.5 mm pitch; lidded clamshell; BeCu contacts Au over Ni,https://mstchip.com/store/ic-test-sockets/SKT-QFN64-9X9
+socket,SKT-QFP64-BURN,SKT-QFP64-BURN,Unbranded QFP64 test socket (standard / custom RFQ),Body 10 x 10 mm,0.5 mm pitch; open-top pinch type,https://mstchip.com/store/ic-test-sockets/SKT-QFP64-BURN
 socket,SKT-SOP8-DIP,SKT-SOP8-DIP,Unbranded SOIC8 150 mil to DIP8 ZIF adapter (RFQ),Body 3.9 mm,1.27 mm pitch; ZIF open-top; DIP8 plug,https://mstchip.com/store/ic-test-sockets/SKT-SOP8-DIP
