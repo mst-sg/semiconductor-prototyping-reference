@@ -2,23 +2,23 @@
 
 Engineering reference for fab equipment engineers, 200 mm / 300 mm legacy tool owners, and process engineers sourcing drawing-based monocrystalline silicon replacement consumables.
 
-> **Important sourcing note:** Silicon chamber consumables are **made-to-print / drawing-based parts** (not generic commodity catalog items). Always quote against the OEM part number/revision or a controlled dimensional drawing specifying resistivity, crystal orientation, surface finish, and cleanliness packaging.
+> **Trademark & sourcing notice:** All parts are **made-to-print / sample-verified third-party consumables** quoted strictly via RFQ (no placeholder pricing). Equipment platform names (`Applied Materials / AMAT`, `Lam Research`, `Tokyo Electron / TEL`, `Kokusai Electric`, `ASM`, `Mattson`) are listed strictly as engineering reference families; MST is not affiliated with those OEMs. Always confirm exact OEM part number, drawing revision, resistivity, surface finish, and cleanliness packaging before manufacture.
 
-## 1. Plasma-Etch, RTP, PVD/CVD & Diffusion Silicon Consumables (`11` published families)
+## 1. Silicon Chamber Parts by Process & Reference OEM Tool Family (`11` live RFQ families)
 
-| MST SKU | Chamber / Process | Component Family | Typical Scope | Critical Parameters to Specify on RFQ | Spec / RFQ Page |
+| MST SKU | Process | Component | Wafer Scope | Reference OEM Tool Families *(verify P/N & rev on RFQ)* | Spec / RFQ |
 |---|---|---|---|---|---|
-| `SI-FOCUS-RING-RFQ` | Plasma Etch | Silicon Focus Ring | 200 / 300 mm made-to-print | OEM P/N & rev, ID/OD, step height, cross-section, resistivity (Ω·cm), flatness/roughness | [View](https://mstchip.com/store/silicon-parts/SI-FOCUS-RING-RFQ) |
-| `SI-EDGE-RING-RFQ` | Plasma Etch | Silicon Edge / Ground Ring | 200 / 300 mm made-to-print | Chamber position, edge profile, contact face, chamfer tolerance, dopant & resistivity | [View](https://mstchip.com/store/silicon-parts/SI-EDGE-RING-RFQ) |
-| `SI-UPPER-GROUND-RING-RFQ` | Plasma Etch | Silicon Upper Ground Ring | 200 / 300 mm made-to-print | Upper assembly interface, mounting holes, contact faces, OEM rev, resistivity | [View](https://mstchip.com/store/silicon-parts/SI-UPPER-GROUND-RING-RFQ) |
-| `SI-SHOWERHEAD-RFQ` | Plasma Etch | Silicon Showerhead / Upper Electrode | 200 / 300 mm made-to-print | Gas-hole diameter, hole count/pattern tolerance, gas-side face, flatness, bonding readiness | [View](https://mstchip.com/store/silicon-parts/SI-SHOWERHEAD-RFQ) |
-| `SI-C-SHROUD-RFQ` | Plasma Etch | Silicon C-Shroud / C-Section | 200 / 300 mm made-to-print | Installed position, slot width, mating profile, assembly drawing or OEM P/N | [View](https://mstchip.com/store/silicon-parts/SI-C-SHROUD-RFQ) |
-| `SI-GUARD-RING-RFQ` | RTP | Silicon Edge & Guard Ring | 200 / 300 mm made-to-print | RTP tool model, wafer diameter, ring support geometry, thermal cycle | [View](https://mstchip.com/store/silicon-parts/SI-GUARD-RING-RFQ) |
-| `SI-BOAT-RFQ` | Vertical Diffusion / LPCVD | Silicon Wafer Boat / Tower | 150 / 200 mm made-to-print | Wafer diameter, slot count & pitch, wafer contact points, base interface | [View](https://mstchip.com/store/silicon-parts/SI-BOAT-RFQ) |
-| `SI-INJECTOR-RFQ` | Vertical Diffusion / LPCVD | Silicon Gas Injector | Made-to-print | Inlet connection, tube length, outlet-hole diameters & positions | [View](https://mstchip.com/store/silicon-parts/SI-INJECTOR-RFQ) |
-| `SI-PEDESTAL-RFQ` | Vertical Diffusion / LPCVD | Silicon Pedestal / Cap | Made-to-print | Upper/lower mating faces, support height, locating features | [View](https://mstchip.com/store/silicon-parts/SI-PEDESTAL-RFQ) |
-| `SI-FIN-RFQ` | Vertical Diffusion / LPCVD | Silicon Fin | Made-to-print | Installation position, fin profile, thickness, mating edge tolerances | [View](https://mstchip.com/store/silicon-parts/SI-FIN-RFQ) |
-| `SI-TRAY-RFQ` | PVD / CVD | Silicon Process Tray | Made-to-print | Support profile, contact points, alignment features, lift interface | [View](https://mstchip.com/store/silicon-parts/SI-TRAY-RFQ) |
+| `SI-FOCUS-RING-RFQ` | Plasma Etch | Silicon Focus Ring | 200 mm / 300 mm | AMAT Centura (MxP/MxP+/eMax/DPS/Enabler), Precision 5000; Lam TCP 9100/9400/9600, Alliance, Exelan, Kiyo, Flex; TEL Unity/DRM, Telius, Tactras | [View](https://mstchip.com/store/silicon-parts/SI-FOCUS-RING-RFQ) |
+| `SI-EDGE-RING-RFQ` | Plasma Etch | Silicon Edge / Ground Ring | 200 mm / 300 mm | AMAT Centura (MxP/eMax/DPS/Enabler); Lam Alliance, Exelan, Kiyo, Flex; TEL Unity/DRM, Telius, Tactras | [View](https://mstchip.com/store/silicon-parts/SI-EDGE-RING-RFQ) |
+| `SI-UPPER-GROUND-RING-RFQ` | Plasma Etch | Silicon Upper Ground Ring | 200 mm / 300 mm | AMAT Centura (MxP/eMax/DPS); Lam Exelan, Kiyo, Flex; TEL Unity/DRM, Telius, Tactras | [View](https://mstchip.com/store/silicon-parts/SI-UPPER-GROUND-RING-RFQ) |
+| `SI-SHOWERHEAD-RFQ` | Plasma Etch | Silicon Showerhead / Upper Electrode | 200 mm / 300 mm | AMAT Centura (MxP/eMax/Producer); Lam Exelan, Kiyo, Flex; TEL Unity/DRM, Telius, Tactras | [View](https://mstchip.com/store/silicon-parts/SI-SHOWERHEAD-RFQ) |
+| `SI-C-SHROUD-RFQ` | Plasma Etch | Silicon C-Shroud / C-Section | 200 mm / 300 mm | Lam Exelan/Flex/Kiyo confinement ring architectures; AMAT Centura etch chambers; TEL Unity/Telius | [View](https://mstchip.com/store/silicon-parts/SI-C-SHROUD-RFQ) |
+| `SI-GUARD-RING-RFQ` | RTP | Silicon Edge & Guard Ring | 200 mm / 300 mm | AMAT Centura XE / Vantage Radiance RTP; legacy 200 mm RTP (Mattson Helios / Steag-class) | [View](https://mstchip.com/store/silicon-parts/SI-GUARD-RING-RFQ) |
+| `SI-BOAT-RFQ` | Vertical Diffusion / LPCVD | Silicon Wafer Boat / Tower | 150 mm / 200 mm / 300 mm | Kokusai DD-8xx/Vertron (200 mm), Quixace (300 mm); TEL Alpha-8SE (200 mm), Telindy (300 mm); ASM A400/A412 (200 mm), Sonora (300 mm) | [View](https://mstchip.com/store/silicon-parts/SI-BOAT-RFQ) |
+| `SI-INJECTOR-RFQ` | Vertical Diffusion / LPCVD | Silicon Gas Injector | 150 mm / 200 mm / 300 mm | Kokusai DD-8xx/Vertron, Quixace; TEL Alpha-8SE, Telindy; ASM A400/A412, Sonora | [View](https://mstchip.com/store/silicon-parts/SI-INJECTOR-RFQ) |
+| `SI-PEDESTAL-RFQ` | Vertical Diffusion / LPCVD | Silicon Pedestal / Cap | 150 mm / 200 mm / 300 mm | Kokusai DD-8xx/Vertron, Quixace; TEL Alpha-8SE, Telindy; ASM A400/A412, Sonora | [View](https://mstchip.com/store/silicon-parts/SI-PEDESTAL-RFQ) |
+| `SI-FIN-RFQ` | Vertical Diffusion / LPCVD | Silicon Fin | 150 mm / 200 mm / 300 mm | Kokusai DD-8xx/Vertron, Quixace; TEL Alpha-8SE, Telindy; ASM A400/A412, Sonora | [View](https://mstchip.com/store/silicon-parts/SI-FIN-RFQ) |
+| `SI-TRAY-RFQ` | PVD / CVD | Silicon Process Tray | 200 mm / 300 mm | AMAT Endura (PVD), Centura, Producer (CVD); Lam Vector (PECVD 300 mm) | [View](https://mstchip.com/store/silicon-parts/SI-TRAY-RFQ) |
 
 ## 2. Vertical Diffusion & LPCVD Wafer Boats: Silicon vs. Quartz vs. SiC
 
@@ -30,7 +30,7 @@ Engineering reference for fab equipment engineers, 200 mm / 300 mm legacy tool o
 
 ## 3. Reverse-Engineering & First-Article Inspection (FAI) Checklist
 
-When replacing an obsolete or multi-sourced 200 mm etch focus ring or RTP edge guard ring without OEM CAD:
+When replacing an obsolete or second-source 200 mm / 300 mm etch focus ring or RTP edge guard ring without OEM CAD:
 1. **Dimensional CMM baseline:** ID, OD, step heights, slot widths, chamfers, concentricity, and flatness across thermal contact planes.
 2. **Material verification:** Monocrystalline ingot purity, dopant type (n/p), electrical resistivity range (Ω·cm), and crystal orientation.
 3. **Surface & edge quality:** Surface roughness (`Ra`), micro-crack / chip inspection under optical magnification, and cleanroom wet-clean packaging (double-bagged vacuum seal).
